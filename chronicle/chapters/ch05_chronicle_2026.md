@@ -23,8 +23,8 @@
 
 ### 表 5.1 2026 年度归档核心统计与 Top 12 社区最高影响力论文榜
 
-- **年度收录总量**：**6,877 篇**（季度分布：`2026-Q1`: 1,926 篇 · `2026-Q2`: 1,751 篇 · `2026-Q3`: 1,445 篇 · `2026-Q4`: 1,755 篇）
-- **平均社区热度**：**18.87 Upvotes** ｜ **代码仓库开源率**：**61.7%**
+- **年度收录总量**：**6,927 篇**（季度分布：`2026-Q1`: 1,926 篇 · `2026-Q2`: 1,751 篇 · `2026-Q3`: 1,445 篇 · `2026-Q4`: 1,805 篇）
+- **平均社区热度**：**18.91 Upvotes** ｜ **代码仓库开源率**：**61.8%**
 
 | 排名 | 日期 | ArXiv ID | 论文标题 | 机构 | 主领域 | Upvotes |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: |
@@ -94,22 +94,22 @@
 
 <!-- AUTO-SYNC:START:recent_frontier_radar -->
 
-> **最新归档滚动窗口**：`2026-11-03` 至 `2026-12-03` ｜ 自动筛选近期最高社区关注度 Top 12 代表作
+> **最新归档滚动窗口**：`2026-11-04` 至 `2026-12-04` ｜ 自动筛选近期最高社区关注度 Top 12 代表作
 
 | 日期 | ArXiv | 标题与核心切入点 | 机构 | 赛道 | 热度 |
 | :--- | :--- | :--- | :--- | :--- | ---: |
+| `2026-12-04` | [2612.00725](https://arxiv.org/abs/2612.00725) | [PuzzleMixEscape: Let Multimodal Large Language Model...](https://huggingface.co/papers/2612.00725) | — | 多模态与统一基座 | **231** |
+| `2026-12-04` | [2611.41659](https://arxiv.org/abs/2611.41659) | [Time to Ground: Can GUI Grounding Match Human Effici...](https://huggingface.co/papers/2611.41659) | OpenDataLab | 多模态与统一基座 | **200** |
 | `2026-11-24` | [2611.29897](https://arxiv.org/abs/2611.29897) | [Motion Mamba 2.0: Autoregressive Diffusion Mamba for...](https://huggingface.co/papers/2611.29897) | Peking University | 模型架构与序列建模 | **171** |
 | `2026-11-18` | [2611.22115](https://arxiv.org/abs/2611.22115) | [TeleChat to Xing4: Advancing Frontier Agentic Models...](https://huggingface.co/papers/2611.22115) | XingChen-AGI | 智能体与代码工程 | **147** |
 | `2026-11-27` | [2611.34051](https://arxiv.org/abs/2611.34051) | [Stable Gated DeltaNet-2: Understanding and Mitigatin...](https://huggingface.co/papers/2611.34051) | MemTensor | 模型架构与序列建模 | **126** |
 | `2026-11-16` | [2611.18359](https://arxiv.org/abs/2611.18359) | [Envisioning Agentic Robotics: A New Era of Robotic S...](https://huggingface.co/papers/2611.18359) | — | 具身智能与物理AI | **108** |
+| `2026-12-04` | [2612.03907](https://arxiv.org/abs/2612.03907) | [Recurloop Transformer: Superposition Across Depth an...](https://huggingface.co/papers/2612.03907) | ZGCAGI | 模型架构与序列建模 | **108** |
 | `2026-11-30` | [2611.35081](https://arxiv.org/abs/2611.35081) | [EponaX: Recipes for Training and Deploying World-Act...](https://huggingface.co/papers/2611.35081) | HorizonRobotics | 具身智能与物理AI | **105** |
 | `2026-11-26` | [2611.34849](https://arxiv.org/abs/2611.34849) | [Real2SimLab: A Unified Platform for Real-to-Simulati...](https://huggingface.co/papers/2611.34849) | PKU-VaLuE-Lab | AI4Science与记忆评测 | **101** |
 | `2026-11-27` | [2611.34232](https://arxiv.org/abs/2611.34232) | [OS-Omni: Benchmarking Generalist Computer-Using Agen...](https://huggingface.co/papers/2611.34232) | Touchstone AI | 智能体与代码工程 | **99** |
 | `2026-11-25` | [2611.25403](https://arxiv.org/abs/2611.25403) | [Antom 3-in-1 Transformer: A Payment Foundation Model](https://huggingface.co/papers/2611.25403) | ant-international | 模型架构与序列建模 | **97** |
-| `2026-11-03` | [2611.00859](https://arxiv.org/abs/2611.00859) | [Wave Forcing: Towards Speed-of-Light Streaming Video...](https://huggingface.co/papers/2611.00859) | DENG Lab @ SJTU | 视觉生成与世界模型 | **96** |
 | `2026-11-10` | [2611.12806](https://arxiv.org/abs/2611.12806) | [Learning Heterogeneous Tactile Representation for Ge...](https://huggingface.co/papers/2611.12806) | Robbyant | 具身智能与物理AI | **91** |
-| `2026-11-18` | [2611.17621](https://arxiv.org/abs/2611.17621) | [AscendGYM: A Cost-Aware Kernel Optimization Benchmar...](https://huggingface.co/papers/2611.17621) | SLAI-AITP | 智能体与代码工程 | **91** |
-| `2026-11-04` | [2611.05275](https://arxiv.org/abs/2611.05275) | [Route Anything: A Study of Model and Policy Routing ...](https://huggingface.co/papers/2611.05275) | — | 具身智能与物理AI | **89** |
 
 <!-- AUTO-SYNC:END:recent_frontier_radar -->
 

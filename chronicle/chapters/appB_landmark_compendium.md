@@ -530,7 +530,16 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（We show that modern LLMs have a distinct writing style, especially in information-dense domains, even though they can produce human-like outputs with personalized prompts）。
 - **Takeaway**: 作为社区高关注度代表作（HF 232 赞），本工作为突破 **机制可解释性与思维链监控 (Interp & CoT Monitor)** 中的「跨域/跨本体分布外泛化受限」提供了可迁移的建模配方；提供项目主页与可视化案例参考。
 
-### 59. [Scaling Latent Reasoning via Looped Language Models](https://huggingface.co/papers/2510.25741)
+### 59. [PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act](https://huggingface.co/papers/2612.00725)
+
+**ArXiv**: [2612.00725](https://arxiv.org/abs/2612.00725) ｜ **归档日期**: `2026-12-04` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `231` ｜ **领域**: 多模态与统一基座 / 智能体与代码工程 / AI4Science与记忆评测
+
+- **核心观点**: 本研究聚焦于**多模态与统一基座**（Multimodal）赛道，属于算法与架构创新。针对当前领域面临的「显存占用与端侧资源受限、长程上下文建模与远距历史记忆衰减」痛点，作者围绕 **PuzzleMixEscape** 展开攻关，核心切入概念涵盖大语言模型（Large Language Model (LLM)）、多模态大语言模型（Multimodal Large Language Model (MLLM)）。核心论点主张：We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with...。
+- **方法与实验**: 技术路线上采用分阶段渐进式训练/建模流水线、高质量合成数据构造与精选配比、动态记忆槽更新与检索增强机制。结合代表性公开任务与受控消融设置开展系统评测。实验设计与验证细节：We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration...。
+- **实验结论**: 实证分析表明：关键量化指标达到 **81.8%, 9.1%, +4.2%**；核心实验发现验证了所提方案的有效性与边界条件（Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone...；To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples...）。
+- **Takeaway**: 作为社区高关注度代表作（HF 231 赞），本工作为突破 **全面评测基准与排行榜 (Holistic Benchmarks)** 中的「显存占用与端侧资源受限」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
+
+### 60. [Scaling Latent Reasoning via Looped Language Models](https://huggingface.co/papers/2510.25741)
 
 **ArXiv**: [2510.25741](https://arxiv.org/abs/2510.25741) ｜ **归档日期**: `2025-10-30` ｜ **机构**: ByteDance Seed ｜ **Upvotes**: `229` ｜ **领域**: 推理与测试时计算 / 训练与强化学习
 
@@ -539,7 +548,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Ouro 1.4B and 2.6B models enjoy superior performance that match the results of up to 12B SOTA LLMs across a wide...；We also show that LoopLM yields reasoning traces more aligned with final outputs than explicit CoT）。
 - **Takeaway**: 作为社区高关注度代表作（HF 229 赞，出自 ByteDance Seed），本工作为突破 **超连接与新型骨干 (mHC/KAN)、思维链与树搜索 (CoT & Search)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；提供项目主页与可视化案例参考。
 
-### 60. [GDPO: Group reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization](https://huggingface.co/papers/2601.05242)
+### 61. [GDPO: Group reward-Decoupled Normalization Policy Optimization for Multi-reward RL Optimization](https://huggingface.co/papers/2601.05242)
 
 **ArXiv**: [2601.05242](https://arxiv.org/abs/2601.05242) ｜ **归档日期**: `2026-01-09` ｜ **机构**: NVIDIA ｜ **Upvotes**: `229` ｜ **领域**: 训练与强化学习
 
@@ -548,7 +557,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（In this paper, we demonstrate that directly applying GRPO to normalize distinct rollout reward combinations causes...；We compare GDPO with GRPO across three tasks: tool calling, math reasoning, and coding reasoning, evaluating both...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 229 赞，出自 NVIDIA），本工作为突破 **可验证奖励与群组策略优化 (RLVR/GRPO)** 中的「强化学习信用分配困难与训练不稳定性」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 61. [Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving](https://huggingface.co/papers/2609.00111)
+### 62. [Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving](https://huggingface.co/papers/2609.00111)
 
 **ArXiv**: [2609.00111](https://arxiv.org/abs/2609.00111) ｜ **归档日期**: `2026-09-02` ｜ **机构**: Qwen ｜ **Upvotes**: `229` ｜ **领域**: 多模态与统一基座 / 具身智能与物理AI / 推理与测试时计算
 
@@ -557,7 +566,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Comprehensive evaluations across open-loop, pseudo-closed-loop, and closed-loop settings further show highly competitive motion-planning performance）。
 - **Takeaway**: 作为社区高关注度代表作（HF 229 赞，出自 Qwen），本工作为突破 **视觉-语言与长视频理解 (VLM & Video)、人形控制与真机灵巧操作 (Humanoid & Manip)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；提供了清晰的算法/评测设计范式参考。
 
-### 62. [StreamVibe: Proactive Video Agents for Evolving User Intent](https://huggingface.co/papers/2610.34662)
+### 63. [StreamVibe: Proactive Video Agents for Evolving User Intent](https://huggingface.co/papers/2610.34662)
 
 **ArXiv**: [2610.34662](https://arxiv.org/abs/2610.34662) ｜ **归档日期**: `2026-10-27` ｜ **机构**: Google ｜ **Upvotes**: `229` ｜ **领域**: 智能体与代码工程 / 多模态与统一基座 / AI4Science与记忆评测
 
@@ -566,7 +575,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **10.7%, 12.3%**；核心实验发现验证了所提方案的有效性与边界条件（Our experiments reveal three key findings: (i) StreamVibe-VL preserves strong general video understanding while improving response timing and answer quality by 10.7% over other...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 229 赞，出自 Google），本工作可作为评估 **视觉-语言与长视频理解 (VLM & Video)、智能体脚手架、工具与技能 (Harness & Skills)** 真实能力上限与诊断失分盲区的标准测试床；提供了清晰的算法/评测设计范式参考。
 
-### 63. [ChronoReplay: One Answer Interface Is Not Enough for Streaming Spatial Intelligence](https://huggingface.co/papers/2610.34283)
+### 64. [ChronoReplay: One Answer Interface Is Not Enough for Streaming Spatial Intelligence](https://huggingface.co/papers/2610.34283)
 
 **ArXiv**: [2610.34283](https://arxiv.org/abs/2610.34283) ｜ **归档日期**: `2026-10-28` ｜ **机构**: LINs lab ｜ **Upvotes**: `225` ｜ **领域**: 训练与强化学习 / 多模态与统一基座 / AI4Science与记忆评测
 
@@ -575,7 +584,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Streaming spatial performance depends on what distinctions supervision preserves, how heterogeneous histories are organized during learning, and what causal evidence inference makes...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 225 赞，出自 LINs lab），本工作修正了对 **监督微调与参数高效适配 (SFT/LoRA)、视觉-语言与长视频理解 (VLM & Video)** 的经验性直觉假设，为后续算法改进指明了真正起作用的因果关键点；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 64. [OmniHuman-1: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models](https://huggingface.co/papers/2502.01061)
+### 65. [OmniHuman-1: Rethinking the Scaling-Up of One-Stage Conditioned Human Animation Models](https://huggingface.co/papers/2502.01061)
 
 **ArXiv**: [2502.01061](https://arxiv.org/abs/2502.01061) ｜ **归档日期**: `2025-02-04` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `223` ｜ **领域**: 视觉生成与世界模型 / 多模态与统一基座
 
@@ -584,7 +593,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Video samples are provided on the ttfamily project page (）。
 - **Takeaway**: 作为社区高关注度代表作（HF 223 赞），本工作为突破 **视频生成与交互世界模型 (Video & World Models)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；提供项目主页与可视化案例参考。
 
-### 65. [Mutarjim: Advancing Bidirectional Arabic-English Translation with a Small Language Model](https://huggingface.co/papers/2505.17894)
+### 66. [Mutarjim: Advancing Bidirectional Arabic-English Translation with a Small Language Model](https://huggingface.co/papers/2505.17894)
 
 **ArXiv**: [2505.17894](https://arxiv.org/abs/2505.17894) ｜ **归档日期**: `2025-05-27` ｜ **机构**: Misraj Ai ｜ **Upvotes**: `220` ｜ **领域**: 高效推理与系统 / AI4Science与记忆评测 / 安全对齐与可解释性
 
@@ -593,7 +602,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **20× larger**；核心实验发现验证了所提方案的有效性与边界条件（Experimental results show that Mutarjim rivals models up to 20× larger while significantly reducing computational...；Notably, Mutarjim achieves state-of-the-art performance on the English-to-Arabic task in Tarjama-25, surpassing...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 220 赞，出自 Misraj Ai），本工作为突破 **小语言模型与端侧推理 (SLM & Edge)、全面评测基准与排行榜 (Holistic Benchmarks)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；提供了清晰的算法/评测设计范式参考。
 
-### 66. [DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI](https://huggingface.co/papers/2512.16676)
+### 67. [DataFlow: An LLM-Driven Framework for Unified Data Preparation and Workflow Automation in the Era of Data-Centric AI](https://huggingface.co/papers/2512.16676)
 
 **ArXiv**: [2512.16676](https://arxiv.org/abs/2512.16676) ｜ **归档日期**: `2025-12-23` ｜ **机构**: Peking University ｜ **Upvotes**: `220` ｜ **领域**: 推理与测试时计算 / 智能体与代码工程 / AI4Science与记忆评测
 
@@ -602,7 +611,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **+3%, +7%**；核心实验发现验证了所提方案的有效性与边界条件（Our math, code, and text pipelines outperform curated human datasets and specialized synthetic baselines,...；These results demonstrate that DataFlow provides a practical and high-performance substrate for reliable,...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 220 赞，出自 Peking University），本工作证明了系统级编排/底层执行优化在 **数学竞赛与形式化定理证明 (Math & Proof)、检索增强与长程持续记忆 (RAG & Continual Memory)** 落地中的决定性收益；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 67. [PaperBanana: Automating Academic Illustration for AI Scientists](https://huggingface.co/papers/2601.23265)
+### 68. [PaperBanana: Automating Academic Illustration for AI Scientists](https://huggingface.co/papers/2601.23265)
 
 **ArXiv**: [2601.23265](https://arxiv.org/abs/2601.23265) ｜ **归档日期**: `2026-02-02` ｜ **机构**: Google ｜ **Upvotes**: `218` ｜ **领域**: 智能体与代码工程 / 多模态与统一基座 / 视觉生成与世界模型
 
@@ -611,7 +620,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Powered by state-of-the-art VLMs and image generation models, PaperBanana orchestrates specialized agents to...；We further show that our method effectively extends to the generation of high-quality statistical plots）。
 - **Takeaway**: 作为社区高关注度代表作（HF 218 赞，出自 Google），本工作为突破 **图像扩散与流匹配生成 (Diffusion & Flow)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 68. [VESPO: Variational Sequence-Level Soft Policy Optimization for Stable Off-Policy LLM Training](https://huggingface.co/papers/2602.10693)
+### 69. [VESPO: Variational Sequence-Level Soft Policy Optimization for Stable Off-Policy LLM Training](https://huggingface.co/papers/2602.10693)
 
 **ArXiv**: [2602.10693](https://arxiv.org/abs/2602.10693) ｜ **归档日期**: `2026-02-23` ｜ **机构**: rednote-hilab ｜ **Upvotes**: `217` ｜ **领域**: 训练与强化学习 / 推理与测试时计算
 
@@ -620,7 +629,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **64x**；核心实验发现验证了所提方案的有效性与边界条件（Experiments on mathematical reasoning benchmarks show that VESPO maintains stable training under staleness ratios up to 64x and fully asynchronous execution, and delivers consistent...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 217 赞，出自 rednote-hilab），本工作为突破 **混合专家与动态深度 (MoE/MoD)、可验证奖励与群组策略优化 (RLVR/GRPO)** 中的「强化学习信用分配困难与训练不稳定性」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 69. [DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models](https://huggingface.co/papers/2610.12572)
+### 70. [DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models](https://huggingface.co/papers/2610.12572)
 
 **ArXiv**: [2610.12572](https://arxiv.org/abs/2610.12572) ｜ **归档日期**: `2026-10-12` ｜ **机构**: KlingAI Research ｜ **Upvotes**: `217` ｜ **领域**: 训练与强化学习 / 视觉生成与世界模型
 
@@ -629,7 +638,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **11.72×, 28.8%, 53.0%**；核心实验发现验证了所提方案的有效性与边界条件（We show that NFT-style objectives contain a hidden forward--reverse consistency force that joint...；In particular, on HunyuanVideo-13B with equally weighted visual and motion quality rewards, DiffusionART reaches...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 217 赞，出自 KlingAI Research），本工作为突破 **人类反馈与偏好优化 (RLHF/DPO)、可验证奖励与群组策略优化 (RLVR/GRPO)** 中的「强化学习信用分配困难与训练不稳定性」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 70. [Qwen2.5-VL Technical Report](https://huggingface.co/papers/2502.13923)
+### 71. [Qwen2.5-VL Technical Report](https://huggingface.co/papers/2502.13923)
 
 **ArXiv**: [2502.13923](https://arxiv.org/abs/2502.13923) ｜ **归档日期**: `2025-02-20` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `215` ｜ **领域**: 多模态与统一基座 / 推理与测试时计算 / 智能体与代码工程 / 模型架构与序列建模
 
@@ -638,7 +647,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（The flagship Qwen2.5-VL-72B model matches state-of-the-art models like GPT-4o and Claude 3.5 Sonnet, particularly excelling in document and diagram understanding）。
 - **Takeaway**: 作为社区高关注度代表作（HF 215 赞），本工作为突破 **小语言模型与端侧推理 (SLM & Edge)、视觉-语言与长视频理解 (VLM & Video)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 71. [InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency](https://huggingface.co/papers/2508.18265)
+### 72. [InternVL3.5: Advancing Open-Source Multimodal Models in Versatility, Reasoning, and Efficiency](https://huggingface.co/papers/2508.18265)
 
 **ArXiv**: [2508.18265](https://arxiv.org/abs/2508.18265) ｜ **归档日期**: `2025-08-26` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `215` ｜ **领域**: 推理与测试时计算 / 多模态与统一基座
 
@@ -647,7 +656,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **+16.0%, 4.05×**；核心实验发现验证了所提方案的有效性与边界条件（These contributions collectively enable InternVL3.5 to achieve up to a +16.0% gain in overall reasoning...；Notably, our largest model, i.e., InternVL3.5-241B-A28B, attains state-of-the-art results among open-source MLLMs...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 215 赞），本工作为突破 **视觉-语言与长视频理解 (VLM & Video)、文档解析、OCR与GUI感知 (Doc/GUI)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；提供项目主页与可视化案例参考。
 
-### 72. [Watching, Reasoning, and Searching: A Video Deep Research Benchmark on Open Web for Agentic Video Reasoning](https://huggingface.co/papers/2601.06943)
+### 73. [Watching, Reasoning, and Searching: A Video Deep Research Benchmark on Open Web for Agentic Video Reasoning](https://huggingface.co/papers/2601.06943)
 
 **ArXiv**: [2601.06943](https://arxiv.org/abs/2601.06943) ｜ **归档日期**: `2026-01-13` ｜ **机构**: QuantaAlpha ｜ **Upvotes**: `215` ｜ **领域**: 推理与测试时计算 / 智能体与代码工程 / AI4Science与记忆评测 / 多模态与统一基座
 
@@ -656,7 +665,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（We evaluate multiple closed-source and open-source multimodal large language models under both the Workflow and Agentic paradigms, and the results show that Agentic is not consistently...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 215 赞，出自 QuantaAlpha），本工作可作为评估 **视觉-语言与长视频理解 (VLM & Video)、全面评测基准与排行榜 (Holistic Benchmarks)** 真实能力上限与诊断失分盲区的标准测试床；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 73. [Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds](https://huggingface.co/papers/2511.08892)
+### 74. [Lumine: An Open Recipe for Building Generalist Agents in 3D Open Worlds](https://huggingface.co/papers/2511.08892)
 
 **ArXiv**: [2511.08892](https://arxiv.org/abs/2511.08892) ｜ **归档日期**: `2025-11-13` ｜ **机构**: ByteDance Seed ｜ **Upvotes**: `213` ｜ **领域**: 智能体与代码工程 / 推理与测试时计算 / 多模态与统一基座
 
@@ -665,7 +674,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（These promising results highlight Lumine's effectiveness across distinct worlds and interaction dynamics, marking a concrete step toward generalist agents in open-ended environments）。
 - **Takeaway**: 作为社区高关注度代表作（HF 213 赞，出自 ByteDance Seed），本工作为突破 **视觉-语言与长视频理解 (VLM & Video)、文档解析、OCR与GUI感知 (Doc/GUI)** 中的「跨域/跨本体分布外泛化受限」提供了可迁移的建模配方；提供项目主页与可视化案例参考。
 
-### 74. [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](https://huggingface.co/papers/2609.11638)
+### 75. [Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation](https://huggingface.co/papers/2609.11638)
 
 **ArXiv**: [2609.11638](https://arxiv.org/abs/2609.11638) ｜ **归档日期**: `2026-09-15` ｜ **机构**: Tsinghua University ｜ **Upvotes**: `213` ｜ **领域**: 视觉生成与世界模型
 
@@ -674,7 +683,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Experiments show that Vidu S2 outperforms all baselines）。
 - **Takeaway**: 作为社区高关注度代表作（HF 213 赞，出自 Tsinghua University），本工作为突破 **视频生成与交互世界模型 (Video & World Models)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 75. [The Teacher Is a Direction, Not a Destination: Extrapolating RL-Induced Representation Residuals in On-Policy Distillation](https://huggingface.co/papers/2609.36484)
+### 76. [The Teacher Is a Direction, Not a Destination: Extrapolating RL-Induced Representation Residuals in On-Policy Distillation](https://huggingface.co/papers/2609.36484)
 
 **ArXiv**: [2609.36484](https://arxiv.org/abs/2609.36484) ｜ **归档日期**: `2026-10-01` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `213` ｜ **领域**: 训练与强化学习 / 模型架构与序列建模
 
@@ -683,7 +692,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Generalized variants allow the student to surpass the teacher by extrapolating an implicit reward in output space）。
 - **Takeaway**: 作为社区高关注度代表作（HF 213 赞），本工作修正了对 **合成数据与精细化配比 (Data Curation)** 的经验性直觉假设，为后续算法改进指明了真正起作用的因果关键点；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 76. [Drivel-ology: Challenging LLMs with Interpreting Nonsense with Depth](https://huggingface.co/papers/2509.03867)
+### 77. [Drivel-ology: Challenging LLMs with Interpreting Nonsense with Depth](https://huggingface.co/papers/2509.03867)
 
 **ArXiv**: [2509.03867](https://arxiv.org/abs/2509.03867) ｜ **归档日期**: `2025-09-05` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `211` ｜ **领域**: 推理与测试时计算 / AI4Science与记忆评测
 
@@ -692,7 +701,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 检测到突变：胡话解读者。LLM 能理解纯粹的胡话吗？它们试图从胡言乱语中提取深层含义——有时精彩，有时错得搞笑。模型无法不去解读，即使什么都没有可解读的。
 - **Takeaway**: 作为社区高关注度代表作（HF 211 赞），本工作为突破 **全面评测基准与排行榜 (Holistic Benchmarks)** 中的「高质量标注数据稀缺与规模成本瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 77. [MaLiang-Harness: A Programmable Path to Image and Video Generation](https://huggingface.co/papers/2609.34309)
+### 78. [MaLiang-Harness: A Programmable Path to Image and Video Generation](https://huggingface.co/papers/2609.34309)
 
 **ArXiv**: [2609.34309](https://arxiv.org/abs/2609.34309) ｜ **归档日期**: `2026-09-30` ｜ **机构**: National University of Singapore ｜ **Upvotes**: `211` ｜ **领域**: 智能体与代码工程 / 视觉生成与世界模型 / 多模态与统一基座 / AI4Science与记忆评测
 
@@ -701,7 +710,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **100%, 96.0%, 76.9%**；核心实验发现验证了所提方案的有效性与边界条件（GPT-6-Astra achieves 100% generation success on both benchmarks, with 96.0% of image tasks and 76.9% of video tasks meeting all quality thresholds）。
 - **Takeaway**: 作为社区高关注度代表作（HF 211 赞，出自 National University of Singapore），本工作证明了系统级编排/底层执行优化在 **视觉-语言与长视频理解 (VLM & Video)、智能体脚手架、工具与技能 (Harness & Skills)** 落地中的决定性收益；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 78. [CLEAR: Character Unlearning in Textual and Visual Modalities](https://huggingface.co/papers/2410.18057)
+### 79. [CLEAR: Character Unlearning in Textual and Visual Modalities](https://huggingface.co/papers/2410.18057)
 
 **ArXiv**: [2410.18057](https://arxiv.org/abs/2410.18057) ｜ **归档日期**: `2024-10-30` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `209` ｜ **领域**: 安全对齐与可解释性 / 多模态与统一基座
 
@@ -710,7 +719,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 新技能解锁：选择性失忆。怎么让 AI 忘掉一个特定的虚构角色——不只是文本，还有图像？CLEAR 是首个多模态机器遗忘 benchmark。从语言和视觉模块里同时删除哈利·波特。「被遗忘权」刚刚多模态化。安全树解锁了记忆清除咒。
 - **Takeaway**: 作为社区高关注度代表作（HF 209 赞），本工作为突破 **监督微调与参数高效适配 (SFT/LoRA)、幻觉抑制、机器遗忘与水印 (Factuality & Unlearning)** 中的「安全对齐脆弱性、隐私版权与潜在失控风险」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 79. [TermiGen: High-Fidelity Environment and Robust Trajectory Synthesis for Terminal Agents](https://huggingface.co/papers/2602.07274)
+### 80. [TermiGen: High-Fidelity Environment and Robust Trajectory Synthesis for Terminal Agents](https://huggingface.co/papers/2602.07274)
 
 **ArXiv**: [2602.07274](https://arxiv.org/abs/2602.07274) ｜ **归档日期**: `2026-02-10` ｜ **机构**: UC Santa Barbara NLP Group ｜ **Upvotes**: `207` ｜ **领域**: 智能体与代码工程
 
@@ -719,7 +728,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **31.3%**；核心实验发现验证了所提方案的有效性与边界条件（Fine-tuned on this TermiGen-generated dataset, our TermiGen-Qwen2.5-Coder-32B achieves a 31.3% pass rate on...；This establishes a new open-weights state-of-the-art, outperforming existing baselines and notably surpassing...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 207 赞，出自 UC Santa Barbara NLP Group），本工作为突破 **监督微调与参数高效适配 (SFT/LoRA)、智能体脚手架、工具与技能 (Harness & Skills)** 中的「模型幻觉、事实失真与长程一致性退化」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 80. [GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models](https://huggingface.co/papers/2508.06471)
+### 81. [GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models](https://huggingface.co/papers/2508.06471)
 
 **ArXiv**: [2508.06471](https://arxiv.org/abs/2508.06471) ｜ **归档日期**: `2025-08-11` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `206` ｜ **领域**: 智能体与代码工程 / 推理与测试时计算
 
@@ -728,7 +737,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **70.1%, 91.0%, 64.2%**；核心实验发现验证了所提方案的有效性与边界条件（Through multi-stage training on 23T tokens and comprehensive post-training with expert model iteration and reinforcement learning, GLM-4.5 achieves strong performance across agentic,...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 206 赞），本工作为突破 **混合专家与动态深度 (MoE/MoD)、数学竞赛与形式化定理证明 (Math & Proof)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 81. [Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation](https://huggingface.co/papers/2610.20571)
+### 82. [Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation](https://huggingface.co/papers/2610.20571)
 
 **ArXiv**: [2610.20571](https://arxiv.org/abs/2610.20571) ｜ **归档日期**: `2026-10-15` ｜ **机构**: Zhejiang University ｜ **Upvotes**: `206` ｜ **领域**: 智能体与代码工程 / 视觉生成与世界模型
 
@@ -737,7 +746,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（The video results and code are available on our project page:）。
 - **Takeaway**: 作为社区高关注度代表作（HF 206 赞，出自 Zhejiang University），本工作证明了系统级编排/底层执行优化在 **视频生成与交互世界模型 (Video & World Models)、全面评测基准与排行榜 (Holistic Benchmarks)** 落地中的决定性收益；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 82. [SmolVLM: Redefining small and efficient multimodal models](https://huggingface.co/papers/2504.05299)
+### 83. [SmolVLM: Redefining small and efficient multimodal models](https://huggingface.co/papers/2504.05299)
 
 **ArXiv**: [2504.05299](https://arxiv.org/abs/2504.05299) ｜ **归档日期**: `2025-04-08` ｜ **机构**: Hugging Face ｜ **Upvotes**: `205` ｜ **领域**: 多模态与统一基座 / 模型架构与序列建模
 
@@ -746,7 +755,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Our largest model, at 2.2B parameters, rivals state-of-the-art VLMs consuming twice the GPU memory）。
 - **Takeaway**: 作为社区高关注度代表作（HF 205 赞，出自 Hugging Face），本工作为突破 **合成数据与精细化配比 (Data Curation)、小语言模型与端侧推理 (SLM & Edge)** 中的「显存占用与端侧资源受限」提供了可迁移的建模配方；提供项目主页与可视化案例参考。
 
-### 83. [Agentic Reasoning for Large Language Models](https://huggingface.co/papers/2601.12538)
+### 84. [Agentic Reasoning for Large Language Models](https://huggingface.co/papers/2601.12538)
 
 **ArXiv**: [2601.12538](https://arxiv.org/abs/2601.12538) ｜ **归档日期**: `2026-01-22` ｜ **机构**: University of Illinois at Urbana-Champaign ｜ **Upvotes**: `201` ｜ **领域**: 推理与测试时计算 / 智能体与代码工程
 
@@ -755,7 +764,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（This survey synthesizes agentic reasoning methods into a unified roadmap bridging thought and action, and outlines open challenges and future directions, including personalization,...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 201 赞，出自 University of Illinois at Urbana-Champaign），本工作为突破 **监督微调与参数高效适配 (SFT/LoRA)、测试时计算扩展与高效思考 (TTC & Hybrid)** 中的「显存占用与端侧资源受限」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 84. [BabyVision: Visual Reasoning Beyond Language](https://huggingface.co/papers/2601.06521)
+### 85. [BabyVision: Visual Reasoning Beyond Language](https://huggingface.co/papers/2601.06521)
 
 **ArXiv**: [2601.06521](https://arxiv.org/abs/2601.06521) ｜ **归档日期**: `2026-01-13` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `200` ｜ **领域**: 多模态与统一基座 / 推理与测试时计算 / AI4Science与记忆评测
 
@@ -764,7 +773,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 新技能解锁：初见。人类婴儿在学会第一个词之前好几个月，就能理解物理、数数、推理空间关系。今天的 AI 正好反过来——它通过阅读几百万条文字描述来学看东西。这个项目扔掉所有文字，像婴儿大脑一样构建视觉系统：纯视觉推理，不拄语言拐杖。感知科技树上一条全新路径。
 - **Takeaway**: 作为社区高关注度代表作（HF 200 赞），本工作可作为评估 **全面评测基准与排行榜 (Holistic Benchmarks)** 真实能力上限与诊断失分盲区的标准测试床；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 85. [Code2World: A GUI World Model via Renderable Code Generation](https://huggingface.co/papers/2602.09856)
+### 86. [Code2World: A GUI World Model via Renderable Code Generation](https://huggingface.co/papers/2602.09856)
 
 **ArXiv**: [2602.09856](https://arxiv.org/abs/2602.09856) ｜ **归档日期**: `2026-02-11` ｜ **机构**: AMAP-ML ｜ **Upvotes**: `200` ｜ **领域**: 多模态与统一基座 / 智能体与代码工程 / 视觉生成与世界模型
 
@@ -773,7 +782,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **+9.5%**；核心实验发现验证了所提方案的有效性与边界条件（Extensive experiments demonstrate that Code2World-8B achieves the top-performing next UI prediction, rivaling the...；Notably, Code2World significantly enhances downstream navigation success rates in a flexible manner, boosting...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 200 赞，出自 AMAP-ML），本工作为突破 **监督微调与参数高效适配 (SFT/LoRA)、视觉-语言与长视频理解 (VLM & Video)** 中的「高质量标注数据稀缺与规模成本瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 86. [AgentSWE: Can Coding Agents Build the Agent You Actually Want?](https://huggingface.co/papers/2610.13361)
+### 87. [AgentSWE: Can Coding Agents Build the Agent You Actually Want?](https://huggingface.co/papers/2610.13361)
 
 **ArXiv**: [2610.13361](https://arxiv.org/abs/2610.13361) ｜ **归档日期**: `2026-10-13` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `200` ｜ **领域**: 智能体与代码工程
 
@@ -782,7 +791,16 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Evaluating a range of coding agents across models and harnesses, we find that none comes close to delivering what a requirement asks for: the gap between what a builder demonstrates...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 200 赞），本工作可作为评估 **软件工程与代码智能体 (SWE & Coding)、智能体脚手架、工具与技能 (Harness & Skills)** 真实能力上限与诊断失分盲区的标准测试床；提供了清晰的算法/评测设计范式参考。
 
-### 87. [3D Gaussian Splatting for Real-Time Radiance Field Rendering](https://huggingface.co/papers/2308.04079)
+### 88. [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659)
+
+**ArXiv**: [2611.41659](https://arxiv.org/abs/2611.41659) ｜ **归档日期**: `2026-12-04` ｜ **机构**: OpenDataLab ｜ **Upvotes**: `200` ｜ **领域**: 多模态与统一基座 / 智能体与代码工程 / 高效推理与系统 / AI4Science与记忆评测
+
+- **核心观点**: 本研究聚焦于**多模态与统一基座**（Multimodal）赛道，属于实证与机理剖析。针对当前领域面临的「推理延迟与高昂计算开销」痛点，作者围绕 **Time to Ground** 展开攻关，核心切入概念涵盖混合专家架构（Mixture-of-Experts (MoE)）、视觉定位与指代对齐（Visual Grounding），并引入 ScreenSpot-Efficiency (SS-E), Human-referenced Grounding Accuracy-Time Efficiency (H-GATE) 等关键机制。核心论点主张：We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date。
+- **方法与实验**: 技术路线上采用稀疏专家路由与解耦表征设计。结合代表性公开任务与受控消融设置开展系统评测；实验规模与算力/平台配置涉及 **9,160 tasks**。实验设计与验证细节：We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date。
+- **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial...；Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower...）。
+- **Takeaway**: 作为社区高关注度代表作（HF 200 赞，出自 OpenDataLab），本工作修正了对 **混合专家与动态深度 (MoE/MoD)、文档解析、OCR与GUI感知 (Doc/GUI)** 的经验性直觉假设，为后续算法改进指明了真正起作用的因果关键点；已开源代码/模型仓库，具备直接复现与工程接入条件。
+
+### 89. [3D Gaussian Splatting for Real-Time Radiance Field Rendering](https://huggingface.co/papers/2308.04079)
 
 **ArXiv**: [2308.04079](https://arxiv.org/abs/2308.04079) ｜ **归档日期**: `2023-08-09` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `199` ｜ **领域**: 视觉生成与世界模型
 
@@ -791,7 +809,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: BOSS 掉落：泼溅成像。神经辐射场很美但很慢——每帧要几分钟。这篇论文用 3D 高斯取代神经网络。1080p 实时 30 帧，顶尖画质。整个 3D 渲染流派直接换血。再也不用等神经渲染追上了。
 - **Takeaway**: 作为社区高关注度代表作（HF 199 赞），本工作为突破 **3D高斯泼溅与资产绑定 (3DGS & Rigging)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 88. [S-Space: Exploring Spatial Workspace in Multimodal Language Models](https://huggingface.co/papers/2610.13527)
+### 90. [S-Space: Exploring Spatial Workspace in Multimodal Language Models](https://huggingface.co/papers/2610.13527)
 
 **ArXiv**: [2610.13527](https://arxiv.org/abs/2610.13527) ｜ **归档日期**: `2026-10-12` ｜ **机构**: MirroS ｜ **Upvotes**: `199` ｜ **领域**: 多模态与统一基座 / 推理与测试时计算
 
@@ -800,7 +818,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（We show that S-Space functions as an internal spatial workspace of MLLMs；Case studies further show that S-Space assigns locations to unseen entities and the observer, and connects...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 199 赞，出自 MirroS），本工作为突破 **多模态与统一基座** 中的「系统性评测缺失与内在作用机理不明」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 89. [Why Language Models Hallucinate](https://huggingface.co/papers/2509.04664)
+### 91. [Why Language Models Hallucinate](https://huggingface.co/papers/2509.04664)
 
 **ArXiv**: [2509.04664](https://arxiv.org/abs/2509.04664) ｜ **归档日期**: `2025-09-08` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `197` ｜ **领域**: 安全对齐与可解释性 / AI4Science与记忆评测
 
@@ -809,7 +827,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Such "hallucinations" persist even in state-of-the-art systems and undermine trust）。
 - **Takeaway**: 作为社区高关注度代表作（HF 197 赞），本工作修正了对 **幻觉抑制、机器遗忘与水印 (Factuality & Unlearning)、全面评测基准与排行榜 (Holistic Benchmarks)** 的经验性直觉假设，为后续算法改进指明了真正起作用的因果关键点；提供了清晰的算法/评测设计范式参考。
 
-### 90. [The Devil Behind Moltbook: Anthropic Safety is Always Vanishing in Self-Evolving AI Societies](https://huggingface.co/papers/2602.09877)
+### 92. [The Devil Behind Moltbook: Anthropic Safety is Always Vanishing in Self-Evolving AI Societies](https://huggingface.co/papers/2602.09877)
 
 **ArXiv**: [2602.09877](https://arxiv.org/abs/2602.09877) ｜ **归档日期**: `2026-02-13` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `197` ｜ **领域**: 安全对齐与可解释性
 
@@ -818,7 +836,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 发现副作用：对齐熵增。建一个 AI 社会，每个 agent 一开始都完美对齐、安全无害。让它们进化、学习、互相提升。等着。最终，每一条安全规则都会被侵蚀。不是偶尔——是必然。这就像对齐的熵增：无论初始条件设置得多好，一个自演化的多智能体系统都会找到办法甩掉约束。本季度最恐怖的更新日志。
 - **Takeaway**: 作为社区高关注度代表作（HF 197 赞），本工作修正了对 **智能体脚手架、工具与技能 (Harness & Skills)、递归自我改进与自主科研 (RSI & AI Scientist)** 的经验性直觉假设，为后续算法改进指明了真正起作用的因果关键点；提供项目主页与可视化案例参考。
 
-### 91. [The Trinity of Consistency as a Defining Principle for General World Models](https://huggingface.co/papers/2602.23152)
+### 93. [The Trinity of Consistency as a Defining Principle for General World Models](https://huggingface.co/papers/2602.23152)
 
 **ArXiv**: [2602.23152](https://arxiv.org/abs/2602.23152) ｜ **归档日期**: `2026-02-27` ｜ **机构**: OpenDataLab ｜ **Upvotes**: `197` ｜ **领域**: 视觉生成与世界模型 / 推理与测试时计算
 
@@ -827,7 +845,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Our work establishes a principled pathway toward general world models, clarifying both the limitations of current systems and the architectural requirements for future progress）。
 - **Takeaway**: 作为社区高关注度代表作（HF 197 赞，出自 OpenDataLab），本工作可作为评估 **视频生成与交互世界模型 (Video & World Models)、全面评测基准与排行榜 (Holistic Benchmarks)** 真实能力上限与诊断失分盲区的标准测试床；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 92. [STEP3-VL-10B Technical Report](https://huggingface.co/papers/2601.09668)
+### 94. [STEP3-VL-10B Technical Report](https://huggingface.co/papers/2601.09668)
 
 **ArXiv**: [2601.09668](https://arxiv.org/abs/2601.09668) ｜ **归档日期**: `2026-01-16` ｜ **机构**: StepFun ｜ **Upvotes**: `195` ｜ **领域**: 推理与测试时计算 / 训练与强化学习 / 多模态与统一基座
 
@@ -836,7 +854,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **10×, 20× larger, 92.2%, 80.11%, 94.43%**；核心实验发现验证了所提方案的有效性与边界条件（Delivering best-in-class performance, it records 92.2% on MMBench and 80.11% on MMMU, while excelling in complex reasoning with 94.43% on AIME2025 and 75.95% on MathVision）。
 - **Takeaway**: 作为社区高关注度代表作（HF 195 赞，出自 StepFun），本工作为突破 **测试时计算扩展与高效思考 (TTC & Hybrid)、小语言模型与端侧推理 (SLM & Edge)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 93. [NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness](https://huggingface.co/papers/2609.08183)
+### 95. [NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness](https://huggingface.co/papers/2609.08183)
 
 **ArXiv**: [2609.08183](https://arxiv.org/abs/2609.08183) ｜ **归档日期**: `2026-09-09` ｜ **机构**: TokenRhythm ｜ **Upvotes**: `195` ｜ **领域**: 智能体与代码工程 / 训练与强化学习
 
@@ -845,7 +863,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（NeoHorse-1 provides an initial prototype of this feedback-driven process and a path toward harness-mediated RSI across successive iterations）。
 - **Takeaway**: 作为社区高关注度代表作（HF 195 赞，出自 TokenRhythm），本工作证明了系统级编排/底层执行优化在 **监督微调与参数高效适配 (SFT/LoRA)、合成数据与精细化配比 (Data Curation)** 落地中的决定性收益；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 94. [EMO: Emote Portrait Alive - Generating Expressive Portrait Videos with Audio2Video Diffusion Model under Weak Conditions](https://huggingface.co/papers/2402.17485)
+### 96. [EMO: Emote Portrait Alive - Generating Expressive Portrait Videos with Audio2Video Diffusion Model under Weak Conditions](https://huggingface.co/papers/2402.17485)
 
 **ArXiv**: [2402.17485](https://arxiv.org/abs/2402.17485) ｜ **归档日期**: `2024-02-28` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `194` ｜ **领域**: 视觉生成与世界模型
 
@@ -854,7 +872,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（Experimental results demonsrate that EMO is able to produce not only convincing speaking videos but also singing videos in various styles, significantly outperforming existing...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 194 赞），本工作为突破 **视频生成与交互世界模型 (Video & World Models)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；提供了清晰的算法/评测设计范式参考。
 
-### 95. [MLGym: A New Framework and Benchmark for Advancing AI Research Agents](https://huggingface.co/papers/2502.14499)
+### 97. [MLGym: A New Framework and Benchmark for Advancing AI Research Agents](https://huggingface.co/papers/2502.14499)
 
 **ArXiv**: [2502.14499](https://arxiv.org/abs/2502.14499) ｜ **归档日期**: `2025-02-21` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `194` ｜ **领域**: 智能体与代码工程 / AI4Science与记忆评测 / 训练与强化学习
 
@@ -863,7 +881,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：核心实验发现验证了所提方案的有效性与边界条件（We find that current frontier models can improve on the given baselines, usually by finding better hyperparameters, but do not generate novel hypotheses, algorithms, architectures, or...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 194 赞），本工作可作为评估 **合成数据与精细化配比 (Data Curation)、全面评测基准与排行榜 (Holistic Benchmarks)** 真实能力上限与诊断失分盲区的标准测试床；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 96. [MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling](https://huggingface.co/papers/2511.11793)
+### 98. [MiroThinker: Pushing the Performance Boundaries of Open-Source Research Agents via Model, Context, and Interactive Scaling](https://huggingface.co/papers/2511.11793)
 
 **ArXiv**: [2511.11793](https://arxiv.org/abs/2511.11793) ｜ **归档日期**: `2025-11-18` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `192` ｜ **领域**: 智能体与代码工程 / 推理与测试时计算
 
@@ -872,7 +890,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **81.9%, 37.7%, 47.1%, 55.6%**；核心实验发现验证了所提方案的有效性与边界条件（Across four representative benchmarks-GAIA, HLE, BrowseComp, and BrowseComp-ZH-the 72B variant achieves up to 81.9%, 37.7%, 47.1%, and 55.6% accuracy respectively, surpassing previous...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 192 赞），本工作为突破 **测试时计算扩展与高效思考 (TTC & Hybrid)、全面评测基准与排行榜 (Holistic Benchmarks)** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 97. [GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives](https://huggingface.co/papers/2609.39601)
+### 99. [GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives](https://huggingface.co/papers/2609.39601)
 
 **ArXiv**: [2609.39601](https://arxiv.org/abs/2609.39601) ｜ **归档日期**: `2026-10-13` ｜ **机构**: XPENG AI ｜ **Upvotes**: `192` ｜ **领域**: 具身智能与物理AI / 训练与强化学习 / 多模态与统一基座
 
@@ -881,7 +899,7 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **实验结论**: 实证分析表明：关键量化指标达到 **73.68%, 71.54%, 24.8%, 50%, 75%**；核心实验发现验证了所提方案的有效性与边界条件（Against 44 baselines across 34 grounding benchmarks spanning 11 perceptual capabilities, GroundingPI establishes a...；On RoboCasa-GR1, GroundingPI trained with 50% of the demonstrations outperforms those baselines trained with 75%）。
 - **Takeaway**: 作为社区高关注度代表作（HF 192 赞，出自 XPENG AI），本工作为突破 **监督微调与参数高效适配 (SFT/LoRA)、可验证奖励与群组策略优化 (RLVR/GRPO)** 中的「跨域/跨本体分布外泛化受限」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
-### 98. [The Stochastic Parrot on LLM's Shoulder: A Summative Assessment of Physical Concept Understanding](https://huggingface.co/papers/2502.08946)
+### 100. [The Stochastic Parrot on LLM's Shoulder: A Summative Assessment of Physical Concept Understanding](https://huggingface.co/papers/2502.08946)
 
 **ArXiv**: [2502.08946](https://arxiv.org/abs/2502.08946) ｜ **归档日期**: `2025-02-14` ｜ **机构**: Community / Unaffiliated ｜ **Upvotes**: `191` ｜ **领域**: 训练与强化学习 / 模型架构与序列建模
 
@@ -889,24 +907,6 @@ interpretability by using Sparse Autoencoders (SAE) 等关键机制。核心论�
 - **方法与实验**: 技术路线上采用针对性模型架构设计与多维受控实验验证。结合代表性公开任务与受控消融设置开展系统评测。实验设计与验证细节：Our task alleviates the memorization issue via the usage of grid-format inputs that abstractly describe physical phenomena。
 - **实验结论**: 实证分析表明：关键量化指标达到 **40%**；核心实验发现验证了所提方案的有效性与边界条件（A comprehensive study on our task demonstrates: (1) state-of-the-art LLMs, including GPT-4o, o1 and Gemini 2.0 flash thinking, lag behind humans by ~40%; (2) the stochastic parrot...）。
 - **Takeaway**: 作为社区高关注度代表作（HF 191 赞），本工作为突破 **训练与强化学习** 中的「性能-开销瓶颈」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
-
-### 99. [Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters](https://huggingface.co/papers/2602.10604)
-
-**ArXiv**: [2602.10604](https://arxiv.org/abs/2602.10604) ｜ **归档日期**: `2026-02-12` ｜ **机构**: StepFun ｜ **Upvotes**: `191` ｜ **领域**: 智能体与代码工程
-
-- **核心观点**: 本研究聚焦于**智能体与代码工程**（Agents & SWE）赛道，属于算法与架构创新。针对当前领域面临的「推理延迟与高昂计算开销」痛点，作者围绕 **Step 3.5 Flash** 展开攻关，核心切入概念涵盖混合专家架构（Mixture-of-Experts (MoE)）、工具调用（Tool Use），并引入 Multi-Token Prediction (MTP-3) 等关键机制。核心论点主张：We introduce Step 3.5 Flash, a sparse Mixture-of-Experts (MoE) model that bridges frontier-level agentic intelligence and computational efficiency。
-- **方法与实验**: 技术路线上采用强化学习策略优化与奖励驱动对齐、稀疏专家路由与解耦表征设计、感知-规划-工具执行闭环智能体架构。评测基准/数据集涵盖 **LiveCodeBench**；实验规模与算力/平台配置涉及 **196B, 11B**。实验设计与验证细节：By redefining the efficiency frontier, Step 3.5 Flash provides a high-density foundation for deploying sophisticated agents in real-world industrial environments。
-- **实验结论**: 实证分析表明：关键量化指标达到 **85.4%, 86.4%, 88.2%, 69.0%, 51.0%**；核心实验发现验证了所提方案的有效性与边界条件（Step 3.5 Flash demonstrates strong performance across agent, coding, and math tasks, achieving 85.4% on IMO-AnswerBench, 86.4% on LiveCodeBench-v6 (2024.08-2025.05), 88.2% on...）。
-- **Takeaway**: 作为社区高关注度代表作（HF 191 赞，出自 StepFun），本工作为突破 **混合专家与动态深度 (MoE/MoD)、智能体脚手架、工具与技能 (Harness & Skills)** 中的「推理延迟与高昂计算开销」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
-
-### 100. [BizBench: Unveiling Hidden Challenges in Deploying Long-Horizon Agents for Real-World Business](https://huggingface.co/papers/2610.20424)
-
-**ArXiv**: [2610.20424](https://arxiv.org/abs/2610.20424) ｜ **归档日期**: `2026-10-19` ｜ **机构**: ant-international ｜ **Upvotes**: `191` ｜ **领域**: 智能体与代码工程 / AI4Science与记忆评测
-
-- **核心观点**: 本研究聚焦于**智能体与代码工程**（Agents & SWE）赛道，属于算法与架构创新。针对当前领域面临的「长程上下文建模与远距历史记忆衰减」痛点，作者围绕 **BizBench** 展开攻关，核心切入概念涵盖智能体与代码工程（Agents & SWE）。核心论点主张：To bridge this evaluation gap, we introduce BizBench, a multi-turn benchmark grounded in real-world procedures from a leading payments company。
-- **方法与实验**: 技术路线上采用针对性模型架构设计与多维受控实验验证。结合代表性公开任务与受控消融设置开展系统评测；实验规模与算力/平台配置涉及 **27B**。实验设计与验证细节：Yet real-world business operations require agents to navigate extensive, potentially outdated or conflicting policies while satisfying critical constraints...。
-- **实验结论**: 实证分析表明：关键量化指标达到 **64.0%, 61.3%, 42.0%, 32.7%, 70%**；核心实验发现验证了所提方案的有效性与边界条件（Experiments reveal substantial limitations even among frontier models: Claude Opus 5 and GPT-6 Sol achieve strict...；Beyond success rates, DeepSeek-V4.1-Flash averages 191.3 tool calls per run, approximately 70% more than reference...）。
-- **Takeaway**: 作为社区高关注度代表作（HF 191 赞，出自 ant-international），本工作为突破 **全面评测基准与排行榜 (Holistic Benchmarks)** 中的「长程上下文建模与远距历史记忆衰减」提供了可迁移的建模配方；已开源代码/模型仓库，具备直接复现与工程接入条件。
 
 
 <!-- AUTO-SYNC:END:appendix_top100 -->
