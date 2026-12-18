@@ -31,43 +31,43 @@
   <text x="396.3" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">25-Q4</text>
   <text x="463.1" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">26-Q2</text>
   <text x="530.0" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">26-Q4</text>
-  <polyline points="62.0,417.9 95.4,382.6 128.9,387.9 162.3,376.7 195.7,391.4 229.1,378.8 262.6,392.5 296.0,365.7 329.4,356.7 362.9,325.1 396.3,316.3 429.7,303.4 463.1,222.3 496.6,212.9 530.0,206.9" fill="none" stroke="#2E7D6B" stroke-width="2.3"/>
+  <polyline points="62.0,417.9 95.4,382.5 128.9,387.9 162.3,376.6 195.7,391.4 229.1,378.7 262.6,392.5 296.0,365.6 329.4,356.6 362.9,324.9 396.3,316.0 429.7,303.1 463.1,221.8 496.6,212.5 530.0,206.9" fill="none" stroke="#2E7D6B" stroke-width="2.3"/>
   <circle cx="62.0" cy="417.9" r="2.8" fill="#2E7D6B"/>
-  <circle cx="95.4" cy="382.6" r="2.8" fill="#2E7D6B"/>
+  <circle cx="95.4" cy="382.5" r="2.8" fill="#2E7D6B"/>
   <circle cx="128.9" cy="387.9" r="2.8" fill="#2E7D6B"/>
-  <circle cx="162.3" cy="376.7" r="2.8" fill="#2E7D6B"/>
+  <circle cx="162.3" cy="376.6" r="2.8" fill="#2E7D6B"/>
   <circle cx="195.7" cy="391.4" r="2.8" fill="#2E7D6B"/>
-  <circle cx="229.1" cy="378.8" r="2.8" fill="#2E7D6B"/>
+  <circle cx="229.1" cy="378.7" r="2.8" fill="#2E7D6B"/>
   <circle cx="262.6" cy="392.5" r="2.8" fill="#2E7D6B"/>
-  <circle cx="296.0" cy="365.7" r="2.8" fill="#2E7D6B"/>
-  <circle cx="329.4" cy="356.7" r="2.8" fill="#2E7D6B"/>
-  <circle cx="362.9" cy="325.1" r="2.8" fill="#2E7D6B"/>
-  <circle cx="396.3" cy="316.3" r="2.8" fill="#2E7D6B"/>
-  <circle cx="429.7" cy="303.4" r="2.8" fill="#2E7D6B"/>
-  <circle cx="463.1" cy="222.3" r="2.8" fill="#2E7D6B"/>
-  <circle cx="496.6" cy="212.9" r="2.8" fill="#2E7D6B"/>
+  <circle cx="296.0" cy="365.6" r="2.8" fill="#2E7D6B"/>
+  <circle cx="329.4" cy="356.6" r="2.8" fill="#2E7D6B"/>
+  <circle cx="362.9" cy="324.9" r="2.8" fill="#2E7D6B"/>
+  <circle cx="396.3" cy="316.0" r="2.8" fill="#2E7D6B"/>
+  <circle cx="429.7" cy="303.1" r="2.8" fill="#2E7D6B"/>
+  <circle cx="463.1" cy="221.8" r="2.8" fill="#2E7D6B"/>
+  <circle cx="496.6" cy="212.5" r="2.8" fill="#2E7D6B"/>
   <circle cx="530.0" cy="206.9" r="2.8" fill="#2E7D6B"/>
   <line x1="62" y1="133" x2="76" y2="133" stroke="#2E7D6B" stroke-width="2.5"/>
   <text x="80" y="136" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">智能体脚手架与技能 (Harness/Skills) (13.7%)</text>
-  <polyline points="62.0,398.6 95.4,382.6 128.9,393.4 162.3,398.2 195.7,403.3 229.1,384.5 262.6,389.7 296.0,369.3 329.4,380.0 362.9,358.5 396.3,381.0 429.7,353.2 463.1,357.4 496.6,358.4 530.0,369.5" fill="none" stroke="#1F4E79" stroke-width="2.3"/>
+  <polyline points="62.0,398.6 95.4,382.5 128.9,393.3 162.3,398.1 195.7,403.2 229.1,384.4 262.6,389.6 296.0,369.2 329.4,379.9 362.9,358.4 396.3,380.9 429.7,353.1 463.1,357.3 496.6,358.2 530.0,370.0" fill="none" stroke="#1F4E79" stroke-width="2.3"/>
   <circle cx="62.0" cy="398.6" r="2.8" fill="#1F4E79"/>
-  <circle cx="95.4" cy="382.6" r="2.8" fill="#1F4E79"/>
-  <circle cx="128.9" cy="393.4" r="2.8" fill="#1F4E79"/>
-  <circle cx="162.3" cy="398.2" r="2.8" fill="#1F4E79"/>
-  <circle cx="195.7" cy="403.3" r="2.8" fill="#1F4E79"/>
-  <circle cx="229.1" cy="384.5" r="2.8" fill="#1F4E79"/>
-  <circle cx="262.6" cy="389.7" r="2.8" fill="#1F4E79"/>
-  <circle cx="296.0" cy="369.3" r="2.8" fill="#1F4E79"/>
-  <circle cx="329.4" cy="380.0" r="2.8" fill="#1F4E79"/>
-  <circle cx="362.9" cy="358.5" r="2.8" fill="#1F4E79"/>
-  <circle cx="396.3" cy="381.0" r="2.8" fill="#1F4E79"/>
-  <circle cx="429.7" cy="353.2" r="2.8" fill="#1F4E79"/>
-  <circle cx="463.1" cy="357.4" r="2.8" fill="#1F4E79"/>
-  <circle cx="496.6" cy="358.4" r="2.8" fill="#1F4E79"/>
-  <circle cx="530.0" cy="369.5" r="2.8" fill="#1F4E79"/>
+  <circle cx="95.4" cy="382.5" r="2.8" fill="#1F4E79"/>
+  <circle cx="128.9" cy="393.3" r="2.8" fill="#1F4E79"/>
+  <circle cx="162.3" cy="398.1" r="2.8" fill="#1F4E79"/>
+  <circle cx="195.7" cy="403.2" r="2.8" fill="#1F4E79"/>
+  <circle cx="229.1" cy="384.4" r="2.8" fill="#1F4E79"/>
+  <circle cx="262.6" cy="389.6" r="2.8" fill="#1F4E79"/>
+  <circle cx="296.0" cy="369.2" r="2.8" fill="#1F4E79"/>
+  <circle cx="329.4" cy="379.9" r="2.8" fill="#1F4E79"/>
+  <circle cx="362.9" cy="358.4" r="2.8" fill="#1F4E79"/>
+  <circle cx="396.3" cy="380.9" r="2.8" fill="#1F4E79"/>
+  <circle cx="429.7" cy="353.1" r="2.8" fill="#1F4E79"/>
+  <circle cx="463.1" cy="357.3" r="2.8" fill="#1F4E79"/>
+  <circle cx="496.6" cy="358.2" r="2.8" fill="#1F4E79"/>
+  <circle cx="530.0" cy="370.0" r="2.8" fill="#1F4E79"/>
   <line x1="297" y1="133" x2="311" y2="133" stroke="#1F4E79" stroke-width="2.5"/>
   <text x="315" y="136" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">代码生成与软件工程 (SWE) (3.9%)</text>
-  <polyline points="62.0,430.8 95.4,434.0 128.9,425.9 162.3,429.2 195.7,424.5 229.1,426.4 262.6,425.4 296.0,424.4 329.4,422.8 362.9,419.2 396.3,402.0 429.7,394.5 463.1,375.4 496.6,365.3 530.0,334.3" fill="none" stroke="#B84A39" stroke-width="2.3"/>
+  <polyline points="62.0,430.8 95.4,434.0 128.9,425.9 162.3,429.2 195.7,424.5 229.1,426.4 262.6,425.4 296.0,424.4 329.4,422.8 362.9,419.1 396.3,402.0 429.7,394.4 463.1,375.3 496.6,365.1 530.0,334.0" fill="none" stroke="#B84A39" stroke-width="2.3"/>
   <circle cx="62.0" cy="430.8" r="2.8" fill="#B84A39"/>
   <circle cx="95.4" cy="434.0" r="2.8" fill="#B84A39"/>
   <circle cx="128.9" cy="425.9" r="2.8" fill="#B84A39"/>
@@ -77,12 +77,12 @@
   <circle cx="262.6" cy="425.4" r="2.8" fill="#B84A39"/>
   <circle cx="296.0" cy="424.4" r="2.8" fill="#B84A39"/>
   <circle cx="329.4" cy="422.8" r="2.8" fill="#B84A39"/>
-  <circle cx="362.9" cy="419.2" r="2.8" fill="#B84A39"/>
+  <circle cx="362.9" cy="419.1" r="2.8" fill="#B84A39"/>
   <circle cx="396.3" cy="402.0" r="2.8" fill="#B84A39"/>
-  <circle cx="429.7" cy="394.5" r="2.8" fill="#B84A39"/>
-  <circle cx="463.1" cy="375.4" r="2.8" fill="#B84A39"/>
-  <circle cx="496.6" cy="365.3" r="2.8" fill="#B84A39"/>
-  <circle cx="530.0" cy="334.3" r="2.8" fill="#B84A39"/>
+  <circle cx="429.7" cy="394.4" r="2.8" fill="#B84A39"/>
+  <circle cx="463.1" cy="375.3" r="2.8" fill="#B84A39"/>
+  <circle cx="496.6" cy="365.1" r="2.8" fill="#B84A39"/>
+  <circle cx="530.0" cy="334.0" r="2.8" fill="#B84A39"/>
   <line x1="62" y1="148" x2="76" y2="148" stroke="#B84A39" stroke-width="2.5"/>
   <text x="80" y="151" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">递归自我改进 (RSI / AI Scientist) (6.0%)</text>
   <text x="592" y="116" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" fill="#13294B">B. 多模态、世界模型与具身控制 (%)</text>
@@ -95,7 +95,7 @@
   <line x1="592" y1="233.0" x2="1060" y2="233.0" stroke="#E5E0D5" stroke-dasharray="3,3"/>
   <text x="586" y="236.5" text-anchor="end" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">11.1%</text>
   <line x1="592" y1="166.0" x2="1060" y2="166.0" stroke="#E5E0D5" stroke-dasharray="3,3"/>
-  <text x="586" y="169.5" text-anchor="end" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">14.7%</text>
+  <text x="586" y="169.5" text-anchor="end" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.5" fill="#64748B">14.8%</text>
   <text x="592.0" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">23-Q2</text>
   <text x="658.9" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">23-Q4</text>
   <text x="725.7" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">24-Q2</text>
@@ -104,60 +104,60 @@
   <text x="926.3" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">25-Q4</text>
   <text x="993.1" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">26-Q2</text>
   <text x="1060.0" y="450.0" text-anchor="middle" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9" fill="#475569">26-Q4</text>
-  <polyline points="592.0,388.1 625.4,388.8 658.9,309.0 692.3,310.7 725.7,298.9 759.1,327.4 792.6,286.4 826.0,278.7 859.4,337.8 892.9,329.3 926.3,246.4 959.7,267.8 993.1,237.7 1026.6,235.1 1060.0,206.9" fill="none" stroke="#3B7EA1" stroke-width="2.3"/>
-  <circle cx="592.0" cy="388.1" r="2.8" fill="#3B7EA1"/>
-  <circle cx="625.4" cy="388.8" r="2.8" fill="#3B7EA1"/>
-  <circle cx="658.9" cy="309.0" r="2.8" fill="#3B7EA1"/>
-  <circle cx="692.3" cy="310.7" r="2.8" fill="#3B7EA1"/>
-  <circle cx="725.7" cy="298.9" r="2.8" fill="#3B7EA1"/>
-  <circle cx="759.1" cy="327.4" r="2.8" fill="#3B7EA1"/>
-  <circle cx="792.6" cy="286.4" r="2.8" fill="#3B7EA1"/>
-  <circle cx="826.0" cy="278.7" r="2.8" fill="#3B7EA1"/>
-  <circle cx="859.4" cy="337.8" r="2.8" fill="#3B7EA1"/>
-  <circle cx="892.9" cy="329.3" r="2.8" fill="#3B7EA1"/>
-  <circle cx="926.3" cy="246.4" r="2.8" fill="#3B7EA1"/>
-  <circle cx="959.7" cy="267.8" r="2.8" fill="#3B7EA1"/>
-  <circle cx="993.1" cy="237.7" r="2.8" fill="#3B7EA1"/>
-  <circle cx="1026.6" cy="235.1" r="2.8" fill="#3B7EA1"/>
+  <polyline points="592.0,388.4 625.4,389.2 658.9,309.9 692.3,311.6 725.7,299.9 759.1,328.2 792.6,287.5 826.0,279.9 859.4,338.6 892.9,330.1 926.3,247.8 959.7,269.1 993.1,239.2 1026.6,236.7 1060.0,206.9" fill="none" stroke="#3B7EA1" stroke-width="2.3"/>
+  <circle cx="592.0" cy="388.4" r="2.8" fill="#3B7EA1"/>
+  <circle cx="625.4" cy="389.2" r="2.8" fill="#3B7EA1"/>
+  <circle cx="658.9" cy="309.9" r="2.8" fill="#3B7EA1"/>
+  <circle cx="692.3" cy="311.6" r="2.8" fill="#3B7EA1"/>
+  <circle cx="725.7" cy="299.9" r="2.8" fill="#3B7EA1"/>
+  <circle cx="759.1" cy="328.2" r="2.8" fill="#3B7EA1"/>
+  <circle cx="792.6" cy="287.5" r="2.8" fill="#3B7EA1"/>
+  <circle cx="826.0" cy="279.9" r="2.8" fill="#3B7EA1"/>
+  <circle cx="859.4" cy="338.6" r="2.8" fill="#3B7EA1"/>
+  <circle cx="892.9" cy="330.1" r="2.8" fill="#3B7EA1"/>
+  <circle cx="926.3" cy="247.8" r="2.8" fill="#3B7EA1"/>
+  <circle cx="959.7" cy="269.1" r="2.8" fill="#3B7EA1"/>
+  <circle cx="993.1" cy="239.2" r="2.8" fill="#3B7EA1"/>
+  <circle cx="1026.6" cy="236.7" r="2.8" fill="#3B7EA1"/>
   <circle cx="1060.0" cy="206.9" r="2.8" fill="#3B7EA1"/>
   <line x1="592" y1="133" x2="606" y2="133" stroke="#3B7EA1" stroke-width="2.5"/>
-  <text x="610" y="136" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">视频生成与物理世界模型 (12.5%)</text>
-  <polyline points="592.0,356.3 625.4,328.6 658.9,374.5 692.3,363.1 725.7,395.0 759.1,354.6 792.6,349.2 826.0,364.3 859.4,351.1 892.9,344.3 926.3,324.9 959.7,318.8 993.1,327.0 1026.6,296.8 1060.0,258.1" fill="none" stroke="#2F6B3C" stroke-width="2.3"/>
-  <circle cx="592.0" cy="356.3" r="2.8" fill="#2F6B3C"/>
-  <circle cx="625.4" cy="328.6" r="2.8" fill="#2F6B3C"/>
-  <circle cx="658.9" cy="374.5" r="2.8" fill="#2F6B3C"/>
-  <circle cx="692.3" cy="363.1" r="2.8" fill="#2F6B3C"/>
-  <circle cx="725.7" cy="395.0" r="2.8" fill="#2F6B3C"/>
-  <circle cx="759.1" cy="354.6" r="2.8" fill="#2F6B3C"/>
-  <circle cx="792.6" cy="349.2" r="2.8" fill="#2F6B3C"/>
-  <circle cx="826.0" cy="364.3" r="2.8" fill="#2F6B3C"/>
-  <circle cx="859.4" cy="351.1" r="2.8" fill="#2F6B3C"/>
-  <circle cx="892.9" cy="344.3" r="2.8" fill="#2F6B3C"/>
-  <circle cx="926.3" cy="324.9" r="2.8" fill="#2F6B3C"/>
-  <circle cx="959.7" cy="318.8" r="2.8" fill="#2F6B3C"/>
-  <circle cx="993.1" cy="327.0" r="2.8" fill="#2F6B3C"/>
-  <circle cx="1026.6" cy="296.8" r="2.8" fill="#2F6B3C"/>
-  <circle cx="1060.0" cy="258.1" r="2.8" fill="#2F6B3C"/>
+  <text x="610" y="136" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">视频生成与物理世界模型 (12.6%)</text>
+  <polyline points="592.0,356.9 625.4,329.4 658.9,374.9 692.3,363.7 725.7,395.3 759.1,355.2 792.6,349.8 826.0,364.8 859.4,351.8 892.9,345.0 926.3,325.8 959.7,319.7 993.1,327.8 1026.6,297.9 1060.0,257.4" fill="none" stroke="#2F6B3C" stroke-width="2.3"/>
+  <circle cx="592.0" cy="356.9" r="2.8" fill="#2F6B3C"/>
+  <circle cx="625.4" cy="329.4" r="2.8" fill="#2F6B3C"/>
+  <circle cx="658.9" cy="374.9" r="2.8" fill="#2F6B3C"/>
+  <circle cx="692.3" cy="363.7" r="2.8" fill="#2F6B3C"/>
+  <circle cx="725.7" cy="395.3" r="2.8" fill="#2F6B3C"/>
+  <circle cx="759.1" cy="355.2" r="2.8" fill="#2F6B3C"/>
+  <circle cx="792.6" cy="349.8" r="2.8" fill="#2F6B3C"/>
+  <circle cx="826.0" cy="364.8" r="2.8" fill="#2F6B3C"/>
+  <circle cx="859.4" cy="351.8" r="2.8" fill="#2F6B3C"/>
+  <circle cx="892.9" cy="345.0" r="2.8" fill="#2F6B3C"/>
+  <circle cx="926.3" cy="325.8" r="2.8" fill="#2F6B3C"/>
+  <circle cx="959.7" cy="319.7" r="2.8" fill="#2F6B3C"/>
+  <circle cx="993.1" cy="327.8" r="2.8" fill="#2F6B3C"/>
+  <circle cx="1026.6" cy="297.9" r="2.8" fill="#2F6B3C"/>
+  <circle cx="1060.0" cy="257.4" r="2.8" fill="#2F6B3C"/>
   <line x1="827" y1="133" x2="841" y2="133" stroke="#2F6B3C" stroke-width="2.5"/>
-  <text x="845" y="136" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">人形控制与灵巧真机操作 (9.7%)</text>
-  <polyline points="592.0,434.0 625.4,430.2 658.9,434.0 692.3,431.4 725.7,428.8 759.1,429.8 792.6,421.4 826.0,422.2 859.4,412.5 892.9,395.9 926.3,374.9 959.7,378.3 993.1,361.3 1026.6,345.9 1060.0,320.0" fill="none" stroke="#C98A2C" stroke-width="2.3"/>
+  <text x="845" y="136" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">人形控制与灵巧真机操作 (9.8%)</text>
+  <polyline points="592.0,434.0 625.4,430.3 658.9,434.0 692.3,431.4 725.7,428.8 759.1,429.9 792.6,421.5 826.0,422.2 859.4,412.7 892.9,396.2 926.3,375.3 959.7,378.7 993.1,361.9 1026.6,346.6 1060.0,319.1" fill="none" stroke="#C98A2C" stroke-width="2.3"/>
   <circle cx="592.0" cy="434.0" r="2.8" fill="#C98A2C"/>
-  <circle cx="625.4" cy="430.2" r="2.8" fill="#C98A2C"/>
+  <circle cx="625.4" cy="430.3" r="2.8" fill="#C98A2C"/>
   <circle cx="658.9" cy="434.0" r="2.8" fill="#C98A2C"/>
   <circle cx="692.3" cy="431.4" r="2.8" fill="#C98A2C"/>
   <circle cx="725.7" cy="428.8" r="2.8" fill="#C98A2C"/>
-  <circle cx="759.1" cy="429.8" r="2.8" fill="#C98A2C"/>
-  <circle cx="792.6" cy="421.4" r="2.8" fill="#C98A2C"/>
+  <circle cx="759.1" cy="429.9" r="2.8" fill="#C98A2C"/>
+  <circle cx="792.6" cy="421.5" r="2.8" fill="#C98A2C"/>
   <circle cx="826.0" cy="422.2" r="2.8" fill="#C98A2C"/>
-  <circle cx="859.4" cy="412.5" r="2.8" fill="#C98A2C"/>
-  <circle cx="892.9" cy="395.9" r="2.8" fill="#C98A2C"/>
-  <circle cx="926.3" cy="374.9" r="2.8" fill="#C98A2C"/>
-  <circle cx="959.7" cy="378.3" r="2.8" fill="#C98A2C"/>
-  <circle cx="993.1" cy="361.3" r="2.8" fill="#C98A2C"/>
-  <circle cx="1026.6" cy="345.9" r="2.8" fill="#C98A2C"/>
-  <circle cx="1060.0" cy="320.0" r="2.8" fill="#C98A2C"/>
+  <circle cx="859.4" cy="412.7" r="2.8" fill="#C98A2C"/>
+  <circle cx="892.9" cy="396.2" r="2.8" fill="#C98A2C"/>
+  <circle cx="926.3" cy="375.3" r="2.8" fill="#C98A2C"/>
+  <circle cx="959.7" cy="378.7" r="2.8" fill="#C98A2C"/>
+  <circle cx="993.1" cy="361.9" r="2.8" fill="#C98A2C"/>
+  <circle cx="1026.6" cy="346.6" r="2.8" fill="#C98A2C"/>
+  <circle cx="1060.0" cy="319.1" r="2.8" fill="#C98A2C"/>
   <line x1="592" y1="148" x2="606" y2="148" stroke="#C98A2C" stroke-width="2.5"/>
-  <text x="610" y="151" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">视觉-语言-动作基座 (VLA) (6.3%)</text>
+  <text x="610" y="151" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="9.6" fill="#1E293B">视觉-语言-动作基座 (VLA) (6.4%)</text>
   <line x1="24" y1="468" x2="1076" y2="468" stroke="#DED8CC" stroke-width="1"/>
   <text x="24" y="487" font-family="'Hiragino Sans GB', 'PingFang SC', 'Noto Sans CJK SC', 'Source Han Sans SC', 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#6B7280">数据来源：15 个季度子方向关键词精确归类占比（括号内为 2026-Q4 最新季度渗透率）。</text>
 </svg>

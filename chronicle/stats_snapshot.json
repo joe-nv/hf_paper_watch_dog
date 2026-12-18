@@ -1,9 +1,9 @@
 {
   "earliest_date": "2023-05-04",
-  "latest_date": "2026-12-17",
-  "total_days": 933,
-  "total_papers": 18644,
-  "unique_papers": 18629,
+  "latest_date": "2026-12-18",
+  "total_days": 934,
+  "total_papers": 18692,
+  "unique_papers": 18677,
   "years": {
     "2023": {
       "total": 1609,
@@ -2274,193 +2274,193 @@
       ]
     },
     "2026": {
-      "total": 7148,
-      "avg_upvotes": 18.82,
-      "github_rate": 62.17,
-      "project_rate": 51.66,
+      "total": 7196,
+      "avg_upvotes": 18.81,
+      "github_rate": 62.28,
+      "project_rate": 51.88,
       "primary_domain": {
-        "Architecture": 284,
-        "Agents": 1654,
-        "Multimodal": 861,
-        "Efficiency": 374,
-        "Training_RL": 964,
-        "Embodied": 484,
-        "Science_Eval": 690,
-        "Reasoning": 785,
-        "Vision_World": 744,
+        "Architecture": 285,
+        "Agents": 1668,
+        "Multimodal": 865,
+        "Efficiency": 376,
+        "Training_RL": 968,
+        "Embodied": 490,
+        "Science_Eval": 695,
+        "Reasoning": 790,
+        "Vision_World": 751,
         "Safety_Interp": 308
       },
       "multi_domain": {
-        "Architecture": 583,
-        "Agents": 2292,
-        "Reasoning": 1571,
-        "Efficiency": 843,
-        "Multimodal": 1607,
-        "Safety_Interp": 790,
-        "Science_Eval": 1820,
-        "Training_RL": 1769,
-        "Embodied": 757,
-        "Vision_World": 1305
+        "Architecture": 587,
+        "Agents": 2308,
+        "Reasoning": 1581,
+        "Efficiency": 849,
+        "Multimodal": 1617,
+        "Safety_Interp": 794,
+        "Science_Eval": 1831,
+        "Training_RL": 1778,
+        "Embodied": 772,
+        "Vision_World": 1316
       },
       "subtopics": {
-        "data_synth": 751,
-        "slm_edge": 652,
-        "harness_skills": 847,
-        "dyn_bench": 3226,
-        "rlvr_grpo": 539,
-        "swe_coding": 320,
-        "vlm_video_und": 1072,
-        "vla_policy": 326,
-        "humanoid_manip": 530,
-        "peft_sft": 636,
-        "dpo_rlhf": 172,
-        "cot_search": 263,
-        "video_world": 776,
-        "ttc_scaling": 339,
-        "interp_cot_mon": 233,
+        "data_synth": 755,
+        "slm_edge": 655,
+        "harness_skills": 853,
+        "dyn_bench": 3245,
+        "rlvr_grpo": 541,
+        "swe_coding": 321,
+        "vlm_video_und": 1083,
+        "vla_policy": 331,
+        "humanoid_manip": 537,
+        "peft_sft": 637,
+        "dpo_rlhf": 173,
+        "cot_search": 264,
+        "video_world": 784,
+        "ttc_scaling": 342,
+        "interp_cot_mon": 235,
         "ai4science": 271,
-        "math_formal": 303,
-        "rag_memory": 303,
-        "dlm_non_ar": 89,
+        "math_formal": 304,
+        "rag_memory": 305,
+        "dlm_non_ar": 90,
         "fact_unlearn": 117,
         "omni_fusion": 182,
-        "img_flow": 426,
-        "moe_routing": 209,
+        "img_flow": 431,
+        "moe_routing": 211,
         "kv_speculative": 238,
-        "3d_gs_mesh": 162,
-        "redteam_guard": 145,
-        "rsi_self_evol": 290,
+        "3d_gs_mesh": 164,
+        "redteam_guard": 146,
+        "rsi_self_evol": 293,
         "doc_ocr_gui": 243,
         "ssm_linear": 87,
         "quant_lowbit": 49,
-        "residual_arch": 17
+        "residual_arch": 18
       },
       "cooccurrence": {
         "Architecture": {
-          "Architecture": 583,
-          "Vision_World": 124,
+          "Architecture": 587,
+          "Vision_World": 125,
           "Multimodal": 74,
-          "Science_Eval": 106,
-          "Reasoning": 64,
+          "Science_Eval": 107,
+          "Reasoning": 65,
           "Safety_Interp": 55,
-          "Efficiency": 144,
-          "Agents": 36,
-          "Training_RL": 134,
-          "Embodied": 27
+          "Efficiency": 145,
+          "Agents": 37,
+          "Training_RL": 136,
+          "Embodied": 28
         },
         "Agents": {
-          "Agents": 2292,
-          "Reasoning": 420,
-          "Efficiency": 100,
-          "Safety_Interp": 135,
-          "Multimodal": 368,
-          "Training_RL": 391,
-          "Science_Eval": 514,
-          "Architecture": 36,
+          "Agents": 2308,
+          "Reasoning": 423,
+          "Efficiency": 102,
+          "Safety_Interp": 136,
+          "Multimodal": 371,
+          "Training_RL": 394,
+          "Science_Eval": 516,
+          "Architecture": 37,
           "Vision_World": 148,
-          "Embodied": 172
+          "Embodied": 175
         },
         "Reasoning": {
-          "Agents": 420,
-          "Reasoning": 1571,
-          "Efficiency": 123,
-          "Science_Eval": 398,
-          "Training_RL": 470,
+          "Agents": 423,
+          "Reasoning": 1581,
+          "Efficiency": 125,
+          "Science_Eval": 399,
+          "Training_RL": 474,
           "Vision_World": 156,
-          "Multimodal": 364,
-          "Architecture": 64,
-          "Safety_Interp": 131,
-          "Embodied": 89
+          "Multimodal": 366,
+          "Architecture": 65,
+          "Safety_Interp": 132,
+          "Embodied": 91
         },
         "Efficiency": {
-          "Agents": 100,
-          "Reasoning": 123,
-          "Efficiency": 843,
-          "Science_Eval": 158,
-          "Architecture": 144,
-          "Training_RL": 207,
-          "Vision_World": 156,
+          "Agents": 102,
+          "Reasoning": 125,
+          "Efficiency": 849,
+          "Science_Eval": 159,
+          "Architecture": 145,
+          "Training_RL": 208,
+          "Vision_World": 157,
           "Multimodal": 143,
-          "Safety_Interp": 93,
+          "Safety_Interp": 94,
           "Embodied": 51
         },
         "Multimodal": {
-          "Multimodal": 1607,
-          "Safety_Interp": 162,
-          "Science_Eval": 407,
+          "Multimodal": 1617,
+          "Safety_Interp": 164,
+          "Science_Eval": 409,
           "Training_RL": 298,
-          "Reasoning": 364,
+          "Reasoning": 366,
           "Architecture": 74,
-          "Vision_World": 226,
-          "Agents": 368,
-          "Embodied": 188,
+          "Vision_World": 227,
+          "Agents": 371,
+          "Embodied": 192,
           "Efficiency": 143
         },
         "Safety_Interp": {
-          "Multimodal": 162,
-          "Safety_Interp": 790,
-          "Science_Eval": 190,
-          "Agents": 135,
+          "Multimodal": 164,
+          "Safety_Interp": 794,
+          "Science_Eval": 191,
+          "Agents": 136,
           "Vision_World": 129,
           "Architecture": 55,
           "Training_RL": 189,
-          "Reasoning": 131,
-          "Embodied": 43,
-          "Efficiency": 93
+          "Reasoning": 132,
+          "Embodied": 45,
+          "Efficiency": 94
         },
         "Science_Eval": {
-          "Multimodal": 407,
-          "Safety_Interp": 190,
-          "Science_Eval": 1820,
-          "Training_RL": 288,
-          "Vision_World": 241,
-          "Reasoning": 398,
-          "Architecture": 106,
-          "Efficiency": 158,
-          "Agents": 514,
-          "Embodied": 93
+          "Multimodal": 409,
+          "Safety_Interp": 191,
+          "Science_Eval": 1831,
+          "Training_RL": 289,
+          "Vision_World": 245,
+          "Reasoning": 399,
+          "Architecture": 107,
+          "Efficiency": 159,
+          "Agents": 516,
+          "Embodied": 97
         },
         "Training_RL": {
-          "Training_RL": 1769,
-          "Science_Eval": 288,
-          "Vision_World": 257,
-          "Reasoning": 470,
+          "Training_RL": 1778,
+          "Science_Eval": 289,
+          "Vision_World": 258,
+          "Reasoning": 474,
           "Multimodal": 298,
-          "Agents": 391,
+          "Agents": 394,
           "Safety_Interp": 189,
-          "Architecture": 134,
-          "Embodied": 126,
-          "Efficiency": 207
+          "Architecture": 136,
+          "Embodied": 129,
+          "Efficiency": 208
         },
         "Embodied": {
-          "Embodied": 757,
-          "Vision_World": 127,
-          "Training_RL": 126,
-          "Multimodal": 188,
-          "Reasoning": 89,
-          "Safety_Interp": 43,
-          "Science_Eval": 93,
-          "Agents": 172,
+          "Embodied": 772,
+          "Vision_World": 133,
+          "Training_RL": 129,
+          "Multimodal": 192,
+          "Reasoning": 91,
+          "Safety_Interp": 45,
+          "Science_Eval": 97,
+          "Agents": 175,
           "Efficiency": 51,
-          "Architecture": 27
+          "Architecture": 28
         },
         "Vision_World": {
-          "Science_Eval": 241,
-          "Training_RL": 257,
-          "Vision_World": 1305,
+          "Science_Eval": 245,
+          "Training_RL": 258,
+          "Vision_World": 1316,
           "Reasoning": 156,
-          "Architecture": 124,
-          "Embodied": 127,
+          "Architecture": 125,
+          "Embodied": 133,
           "Safety_Interp": 129,
-          "Multimodal": 226,
-          "Efficiency": 156,
+          "Multimodal": 227,
+          "Efficiency": 157,
           "Agents": 148
         }
       },
       "top_orgs": [
         [
           "NVIDIA",
-          124
+          125
         ],
         [
           "Tencent",
@@ -2484,11 +2484,11 @@
         ],
         [
           "Zhejiang University",
-          76
+          77
         ],
         [
           "National University of Singapore",
-          72
+          73
         ],
         [
           "ByteDance Seed",
@@ -2742,6 +2742,27 @@
           "github_repo": "https://github.com/cozheyuanzhangde/compose-cl",
           "hf_url": "https://huggingface.co/papers/2609.06986",
           "arxiv_url": "https://arxiv.org/abs/2609.06986"
+        },
+        {
+          "arxiv_id": "2612.23279",
+          "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "date": "2026-12-18",
+          "year": "2026",
+          "quarter": "2026-Q4",
+          "upvotes": 277,
+          "organization": "BitmanagerAI Speech Lab",
+          "primary_domain": "Multimodal",
+          "domains": [
+            "Multimodal",
+            "Science_Eval"
+          ],
+          "subtopics": [
+            "residual_arch",
+            "dyn_bench"
+          ],
+          "github_repo": "https://github.com/lab260ai/AASIST4",
+          "hf_url": "https://huggingface.co/papers/2612.23279",
+          "arxiv_url": "https://arxiv.org/abs/2612.23279"
         },
         {
           "arxiv_id": "2609.13356",
@@ -3016,28 +3037,6 @@
           "github_repo": "https://github.com/NVlabs/GDPO",
           "hf_url": "https://huggingface.co/papers/2601.05242",
           "arxiv_url": "https://arxiv.org/abs/2601.05242"
-        },
-        {
-          "arxiv_id": "2609.00111",
-          "title": "Qwen-Drive-1.0: An Initial Step towards a Vision-Language Foundation Model for Autonomous Driving",
-          "date": "2026-09-02",
-          "year": "2026",
-          "quarter": "2026-Q3",
-          "upvotes": 229,
-          "organization": "Qwen",
-          "primary_domain": "Multimodal",
-          "domains": [
-            "Multimodal",
-            "Embodied",
-            "Reasoning"
-          ],
-          "subtopics": [
-            "vlm_video_und",
-            "humanoid_manip"
-          ],
-          "github_repo": "",
-          "hf_url": "https://huggingface.co/papers/2609.00111",
-          "arxiv_url": "https://arxiv.org/abs/2609.00111"
         }
       ]
     }
@@ -3901,64 +3900,64 @@
       }
     },
     "2026-Q4": {
-      "total": 2026,
-      "avg_upvotes": 20.14,
-      "github_rate": 67.37,
+      "total": 2074,
+      "avg_upvotes": 20.07,
+      "github_rate": 67.65,
       "primary_domain": {
-        "Training_RL": 248,
-        "Multimodal": 204,
-        "Agents": 536,
-        "Science_Eval": 208,
+        "Training_RL": 252,
+        "Multimodal": 208,
+        "Agents": 550,
+        "Science_Eval": 213,
         "Safety_Interp": 74,
-        "Reasoning": 147,
-        "Embodied": 190,
-        "Architecture": 94,
-        "Vision_World": 215,
-        "Efficiency": 110
+        "Reasoning": 152,
+        "Embodied": 196,
+        "Architecture": 95,
+        "Vision_World": 222,
+        "Efficiency": 112
       },
       "multi_domain": {
-        "Training_RL": 458,
-        "Architecture": 188,
-        "Multimodal": 426,
-        "Agents": 751,
-        "Reasoning": 324,
-        "Science_Eval": 519,
-        "Safety_Interp": 180,
-        "Efficiency": 254,
-        "Embodied": 299,
-        "Vision_World": 389
+        "Training_RL": 467,
+        "Architecture": 192,
+        "Multimodal": 436,
+        "Agents": 767,
+        "Reasoning": 334,
+        "Science_Eval": 530,
+        "Safety_Interp": 184,
+        "Efficiency": 260,
+        "Embodied": 314,
+        "Vision_World": 400
       },
       "subtopics": {
-        "data_synth": 218,
-        "ttc_scaling": 66,
-        "rsi_self_evol": 122,
-        "img_flow": 100,
-        "dyn_bench": 906,
-        "harness_skills": 278,
-        "vlm_video_und": 308,
-        "vla_policy": 127,
-        "video_world": 253,
-        "peft_sft": 187,
-        "3d_gs_mesh": 52,
-        "math_formal": 60,
+        "data_synth": 222,
+        "ttc_scaling": 69,
+        "rsi_self_evol": 125,
+        "img_flow": 105,
+        "dyn_bench": 925,
+        "harness_skills": 284,
+        "vlm_video_und": 319,
+        "vla_policy": 132,
+        "video_world": 261,
+        "peft_sft": 188,
+        "3d_gs_mesh": 54,
+        "math_formal": 61,
         "doc_ocr_gui": 72,
-        "dlm_non_ar": 21,
-        "slm_edge": 167,
-        "humanoid_manip": 196,
-        "rag_memory": 83,
-        "interp_cot_mon": 52,
-        "moe_routing": 74,
-        "swe_coding": 79,
-        "rlvr_grpo": 116,
+        "dlm_non_ar": 22,
+        "slm_edge": 170,
+        "humanoid_manip": 203,
+        "rag_memory": 85,
+        "interp_cot_mon": 54,
+        "moe_routing": 76,
+        "swe_coding": 80,
+        "rlvr_grpo": 118,
         "kv_speculative": 83,
         "omni_fusion": 64,
-        "redteam_guard": 34,
-        "dpo_rlhf": 28,
-        "cot_search": 37,
+        "redteam_guard": 35,
+        "dpo_rlhf": 29,
+        "cot_search": 38,
         "ai4science": 72,
         "fact_unlearn": 24,
         "ssm_linear": 29,
-        "residual_arch": 10,
+        "residual_arch": 11,
         "quant_lowbit": 21
       }
     }
@@ -3967,31 +3966,52 @@
     "Training_RL": 59.1,
     "Reasoning": 63.2,
     "Agents": 63.4,
-    "Multimodal": 65.0,
+    "Multimodal": 65.1,
     "Efficiency": 61.6,
     "Vision_World": 60.9,
-    "Architecture": 63.6,
+    "Architecture": 63.7,
     "Safety_Interp": 61.7,
-    "Embodied": 63.0,
+    "Embodied": 63.3,
     "Science_Eval": 62.9
   },
   "domain_totals": {
-    "Training_RL": 2509,
-    "Reasoning": 2299,
-    "Agents": 2580,
-    "Multimodal": 2602,
-    "Efficiency": 876,
-    "Vision_World": 2806,
-    "Architecture": 885,
+    "Training_RL": 2513,
+    "Reasoning": 2304,
+    "Agents": 2594,
+    "Multimodal": 2606,
+    "Efficiency": 878,
+    "Vision_World": 2813,
+    "Architecture": 886,
     "Safety_Interp": 950,
-    "Embodied": 892,
-    "Science_Eval": 2245
+    "Embodied": 898,
+    "Science_Eval": 2250
   },
   "recent_window": {
-    "from": "2026-11-12",
-    "to": "2026-12-17"
+    "from": "2026-11-13",
+    "to": "2026-12-18"
   },
   "recent_frontier_papers": [
+    {
+      "arxiv_id": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "date": "2026-12-18",
+      "year": "2026",
+      "quarter": "2026-Q4",
+      "upvotes": 277,
+      "organization": "BitmanagerAI Speech Lab",
+      "primary_domain": "Multimodal",
+      "domains": [
+        "Multimodal",
+        "Science_Eval"
+      ],
+      "subtopics": [
+        "residual_arch",
+        "dyn_bench"
+      ],
+      "github_repo": "https://github.com/lab260ai/AASIST4",
+      "hf_url": "https://huggingface.co/papers/2612.23279",
+      "arxiv_url": "https://arxiv.org/abs/2612.23279"
+    },
     {
       "arxiv_id": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
@@ -4389,32 +4409,6 @@
       "github_repo": "https://github.com/DravenALG/Embo-Harness",
       "hf_url": "https://huggingface.co/papers/2611.31201",
       "arxiv_url": "https://arxiv.org/abs/2611.31201"
-    },
-    {
-      "arxiv_id": "2611.18397",
-      "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
-      "date": "2026-11-16",
-      "year": "2026",
-      "quarter": "2026-Q4",
-      "upvotes": 86,
-      "organization": "",
-      "primary_domain": "Agents",
-      "domains": [
-        "Agents",
-        "Embodied",
-        "Multimodal",
-        "Efficiency"
-      ],
-      "subtopics": [
-        "peft_sft",
-        "vlm_video_und",
-        "omni_fusion",
-        "vla_policy",
-        "dyn_bench"
-      ],
-      "github_repo": "https://github.com/RainBowLuoCS/Gamer",
-      "hf_url": "https://huggingface.co/papers/2611.18397",
-      "arxiv_url": "https://arxiv.org/abs/2611.18397"
     }
   ],
   "top_100_landmark_papers": [
@@ -4978,6 +4972,27 @@
       "github_repo": "",
       "hf_url": "https://huggingface.co/papers/2505.24726",
       "arxiv_url": "https://arxiv.org/abs/2505.24726"
+    },
+    {
+      "arxiv_id": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "date": "2026-12-18",
+      "year": "2026",
+      "quarter": "2026-Q4",
+      "upvotes": 277,
+      "organization": "BitmanagerAI Speech Lab",
+      "primary_domain": "Multimodal",
+      "domains": [
+        "Multimodal",
+        "Science_Eval"
+      ],
+      "subtopics": [
+        "residual_arch",
+        "dyn_bench"
+      ],
+      "github_repo": "https://github.com/lab260ai/AASIST4",
+      "hf_url": "https://huggingface.co/papers/2612.23279",
+      "arxiv_url": "https://arxiv.org/abs/2612.23279"
     },
     {
       "arxiv_id": "2506.13585",
@@ -6527,31 +6542,6 @@
       "github_repo": "https://github.com/MiroMindAI/MiroThinker",
       "hf_url": "https://huggingface.co/papers/2511.11793",
       "arxiv_url": "https://arxiv.org/abs/2511.11793"
-    },
-    {
-      "arxiv_id": "2609.39601",
-      "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
-      "date": "2026-10-13",
-      "year": "2026",
-      "quarter": "2026-Q4",
-      "upvotes": 192,
-      "organization": "XPENG AI",
-      "primary_domain": "Embodied",
-      "domains": [
-        "Embodied",
-        "Training_RL",
-        "Multimodal"
-      ],
-      "subtopics": [
-        "peft_sft",
-        "rlvr_grpo",
-        "vlm_video_und",
-        "doc_ocr_gui",
-        "vla_policy"
-      ],
-      "github_repo": "https://github.com/groundingpi/GroundingPI",
-      "hf_url": "https://huggingface.co/papers/2609.39601",
-      "arxiv_url": "https://arxiv.org/abs/2609.39601"
     }
   ]
 }

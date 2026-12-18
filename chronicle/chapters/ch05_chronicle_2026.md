@@ -23,8 +23,8 @@
 
 ### 表 5.1 2026 年度归档核心统计与 Top 12 社区最高影响力论文榜
 
-- **年度收录总量**：**7,148 篇**（季度分布：`2026-Q1`: 1,926 篇 · `2026-Q2`: 1,751 篇 · `2026-Q3`: 1,445 篇 · `2026-Q4`: 2,026 篇）
-- **平均社区热度**：**18.82 Upvotes** ｜ **代码仓库开源率**：**62.2%**
+- **年度收录总量**：**7,196 篇**（季度分布：`2026-Q1`: 1,926 篇 · `2026-Q2`: 1,751 篇 · `2026-Q3`: 1,445 篇 · `2026-Q4`: 2,074 篇）
+- **平均社区热度**：**18.81 Upvotes** ｜ **代码仓库开源率**：**62.3%**
 
 | 排名 | 日期 | ArXiv ID | 论文标题 | 机构 | 主领域 | Upvotes |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: |
@@ -39,7 +39,7 @@
 | 9 | `2026-02-10` | [2602.08222](https://arxiv.org/abs/2602.08222) | [Weak-Driven Learning: How Weak Agents make Strong Agents...](https://huggingface.co/papers/2602.08222) | — | 智能体与代码工程 | **282** |
 | 10 | `2026-09-30` | [2609.33439](https://arxiv.org/abs/2609.33439) | [Raven: The Harness of Harnesses for Composable Agentic I...](https://huggingface.co/papers/2609.33439) | EverMind | 智能体与代码工程 | **281** |
 | 11 | `2026-09-16` | [2609.06986](https://arxiv.org/abs/2609.06986) | [Continual Learning Mechanisms Compose for Long-Horizon M...](https://huggingface.co/papers/2609.06986) | Johns Hopkins Univer.. | AI4Science与记忆评测 | **278** |
-| 12 | `2026-09-15` | [2609.13356](https://arxiv.org/abs/2609.13356) | [ZGCM-1: A Fully Open and Extremely Efficient Foundation ...](https://huggingface.co/papers/2609.13356) | ZGCAGI | 智能体与代码工程 | **268** |
+| 12 | `2026-12-18` | [2612.23279](https://arxiv.org/abs/2612.23279) | [AASIST4: A Large-Scale Study of Speech Deepfake Detectio...](https://huggingface.co/papers/2612.23279) | BitmanagerAI Speech .. | 多模态与统一基座 | **277** |
 
 <!-- AUTO-SYNC:END:year_2026_table -->
 
@@ -94,10 +94,11 @@
 
 <!-- AUTO-SYNC:START:recent_frontier_radar -->
 
-> **最新归档滚动窗口**：`2026-11-12` 至 `2026-12-17` ｜ 自动筛选近期最高社区关注度 Top 12 代表作
+> **最新归档滚动窗口**：`2026-11-13` 至 `2026-12-18` ｜ 自动筛选近期最高社区关注度 Top 12 代表作
 
 | 日期 | ArXiv | 标题与核心切入点 | 机构 | 赛道 | 热度 |
 | :--- | :--- | :--- | :--- | :--- | ---: |
+| `2026-12-18` | [2612.23279](https://arxiv.org/abs/2612.23279) | [AASIST4: A Large-Scale Study of Speech Deepfake Dete...](https://huggingface.co/papers/2612.23279) | BitmanagerAI Speec.. | 多模态与统一基座 | **277** |
 | `2026-12-04` | [2612.00725](https://arxiv.org/abs/2612.00725) | [PuzzleMixEscape: Let Multimodal Large Language Model...](https://huggingface.co/papers/2612.00725) | — | 多模态与统一基座 | **231** |
 | `2026-12-16` | [2612.22573](https://arxiv.org/abs/2612.22573) | [360°-JEPA: Latent Prediction Is All You Need](https://huggingface.co/papers/2612.22573) | — | 视觉生成与世界模型 | **216** |
 | `2026-12-04` | [2611.41659](https://arxiv.org/abs/2611.41659) | [Time to Ground: Can GUI Grounding Match Human Effici...](https://huggingface.co/papers/2611.41659) | OpenDataLab | 多模态与统一基座 | **200** |
@@ -109,7 +110,6 @@
 | `2026-12-08` | [2612.05701](https://arxiv.org/abs/2612.05701) | [Levels of Embodied Intelligence: A Vision and Roadma...](https://huggingface.co/papers/2612.05701) | Roban | 具身智能与物理AI | **121** |
 | `2026-11-16` | [2611.18359](https://arxiv.org/abs/2611.18359) | [Envisioning Agentic Robotics: A New Era of Robotic S...](https://huggingface.co/papers/2611.18359) | — | 具身智能与物理AI | **108** |
 | `2026-12-04` | [2612.03907](https://arxiv.org/abs/2612.03907) | [Recurloop Transformer: Superposition Across Depth an...](https://huggingface.co/papers/2612.03907) | ZGCAGI | 模型架构与序列建模 | **108** |
-| `2026-11-30` | [2611.35081](https://arxiv.org/abs/2611.35081) | [EponaX: Recipes for Training and Deploying World-Act...](https://huggingface.co/papers/2611.35081) | HorizonRobotics | 具身智能与物理AI | **105** |
 
 <!-- AUTO-SYNC:END:recent_frontier_radar -->
 

@@ -17,7 +17,7 @@
 
 | 统计维度 | 2023 | 2024 | 2025 | 2026 | 全周期开源率 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **主领域归档篇数** | 229 篇 | 550 篇 | 962 篇 | 861 篇 | 65.0% |
+| **主领域归档篇数** | 229 篇 | 550 篇 | 962 篇 | 865 篇 | 65.1% |
 | **跨领域多标签渗透率** | 19.2% | 22.8% | 25.1% | 22.5% | — |
 
 | 年份 | ArXiv | 本赛道高影响力里程碑论文 | 机构 | Upvotes |
@@ -25,9 +25,9 @@
 | `2026-02-24` | [2602.20159](https://arxiv.org/abs/2602.20159) | [A Very Big Video Reasoning Suite](https://huggingface.co/papers/2602.20159) | Video-Reason | **514** |
 | `2026-02-03` | [2602.00919](https://arxiv.org/abs/2602.00919) | [Green-VLA: Staged Vision-Language-Action Model for Generalis...](https://huggingface.co/papers/2602.00919) | Sber Robotics Center | **315** |
 | `2025-04-15` | [2504.10479](https://arxiv.org/abs/2504.10479) | [InternVL3: Exploring Advanced Training and Test-Time Recipes...](https://huggingface.co/papers/2504.10479) | — | **306** |
+| `2026-12-18` | [2612.23279](https://arxiv.org/abs/2612.23279) | [AASIST4: A Large-Scale Study of Speech Deepfake Detection ac...](https://huggingface.co/papers/2612.23279) | BitmanagerAI Speech La | **277** |
 | `2025-08-22` | [2508.15763](https://arxiv.org/abs/2508.15763) | [Intern-S1: A Scientific Multimodal Foundation Model](https://huggingface.co/papers/2508.15763) | — | **270** |
 | `2026-02-05` | [2602.04705](https://arxiv.org/abs/2602.04705) | [ERNIE 5.0 Technical Report](https://huggingface.co/papers/2602.04705) | — | **263** |
-| `2025-07-02` | [2507.01006](https://arxiv.org/abs/2507.01006) | [GLM-4.1V-Thinking: Towards Versatile Multimodal Reasoning wi...](https://huggingface.co/papers/2507.01006) | — | **251** |
 
 <!-- AUTO-SYNC:END:domain_stats_Multimodal -->
 

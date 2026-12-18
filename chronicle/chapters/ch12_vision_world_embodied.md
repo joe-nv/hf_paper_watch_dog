@@ -17,7 +17,7 @@
 
 | 统计维度 | 2023 | 2024 | 2025 | 2026 | 全周期开源率 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **主领域归档篇数** | 423 篇 | 778 篇 | 861 篇 | 744 篇 | 60.9% |
+| **主领域归档篇数** | 423 篇 | 778 篇 | 861 篇 | 751 篇 | 60.9% |
 | **跨领域多标签渗透率** | 31.8% | 28.9% | 20.7% | 18.3% | — |
 
 | 年份 | ArXiv | 本赛道高影响力里程碑论文 | 机构 | Upvotes |
@@ -54,15 +54,14 @@
 
 | 统计维度 | 2023 | 2024 | 2025 | 2026 | 全周期开源率 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **主领域归档篇数** | 66 篇 | 98 篇 | 244 篇 | 484 篇 | 63.0% |
-| **跨领域多标签渗透率** | 6.3% | 4.9% | 6.7% | 10.6% | — |
+| **主领域归档篇数** | 66 篇 | 98 篇 | 244 篇 | 490 篇 | 63.3% |
+| **跨领域多标签渗透率** | 6.3% | 4.9% | 6.7% | 10.7% | — |
 
 | 年份 | ArXiv | 本赛道高影响力里程碑论文 | 机构 | Upvotes |
 | :--- | :--- | :--- | :--- | ---: |
 | `2026-02-03` | [2602.00919](https://arxiv.org/abs/2602.00919) | [Green-VLA: Staged Vision-Language-Action Model for Generalis...](https://huggingface.co/papers/2602.00919) | Sber Robotics Center | **315** |
 | `2025-09-12` | [2509.09372](https://arxiv.org/abs/2509.09372) | [VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Lan...](https://huggingface.co/papers/2509.09372) | — | **249** |
 | `2026-09-02` | [2609.00111](https://arxiv.org/abs/2609.00111) | [Qwen-Drive-1.0: An Initial Step towards a Vision-Language Fo...](https://huggingface.co/papers/2609.00111) | Qwen | **229** |
-| `2026-10-13` | [2609.39601](https://arxiv.org/abs/2609.39601) | [GroundingPI: A Grounding Foundation Model towards Physical I...](https://huggingface.co/papers/2609.39601) | XPENG AI | **192** |
 
 <!-- AUTO-SYNC:END:domain_stats_Embodied -->
 

@@ -17,17 +17,17 @@
 
 | 统计维度 | 2023 | 2024 | 2025 | 2026 | 全周期开源率 |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| **主领域归档篇数** | 237 篇 | 488 篇 | 830 篇 | 690 篇 | 62.9% |
-| **跨领域多标签渗透率** | 23.7% | 26.5% | 27.6% | 25.5% | — |
+| **主领域归档篇数** | 237 篇 | 488 篇 | 830 篇 | 695 篇 | 62.9% |
+| **跨领域多标签渗透率** | 23.7% | 26.5% | 27.6% | 25.4% | — |
 
 | 年份 | ArXiv | 本赛道高影响力里程碑论文 | 机构 | Upvotes |
 | :--- | :--- | :--- | :--- | ---: |
 | `2025-09-01` | [2508.18106](https://arxiv.org/abs/2508.18106) | [A.S.E: A Repository-Level Benchmark for Evaluating Security ...](https://huggingface.co/papers/2508.18106) | — | **349** |
 | `2025-05-19` | [2505.09388](https://arxiv.org/abs/2505.09388) | [Qwen3 Technical Report](https://huggingface.co/papers/2505.09388) | Qwen | **338** |
 | `2026-09-16` | [2609.06986](https://arxiv.org/abs/2609.06986) | [Continual Learning Mechanisms Compose for Long-Horizon Memor...](https://huggingface.co/papers/2609.06986) | Johns Hopkins Universi | **278** |
+| `2026-12-18` | [2612.23279](https://arxiv.org/abs/2612.23279) | [AASIST4: A Large-Scale Study of Speech Deepfake Detection ac...](https://huggingface.co/papers/2612.23279) | BitmanagerAI Speech La | **277** |
 | `2025-08-22` | [2508.15763](https://arxiv.org/abs/2508.15763) | [Intern-S1: A Scientific Multimodal Foundation Model](https://huggingface.co/papers/2508.15763) | — | **270** |
 | `2025-07-18` | [2507.13334](https://arxiv.org/abs/2507.13334) | [A Survey of Context Engineering for Large Language Models](https://huggingface.co/papers/2507.13334) | — | **261** |
-| `2024-04-23` | [2404.14219](https://arxiv.org/abs/2404.14219) | [Phi-3 Technical Report: A Highly Capable Language Model Loca...](https://huggingface.co/papers/2404.14219) | Microsoft | **259** |
 
 <!-- AUTO-SYNC:END:domain_stats_Science_Eval -->
 
