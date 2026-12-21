@@ -23,7 +23,7 @@
 
 ### 表 5.1 2026 年度归档核心统计与 Top 12 社区最高影响力论文榜
 
-- **年度收录总量**：**7,196 篇**（季度分布：`2026-Q1`: 1,926 篇 · `2026-Q2`: 1,751 篇 · `2026-Q3`: 1,445 篇 · `2026-Q4`: 2,074 篇）
+- **年度收录总量**：**7,227 篇**（季度分布：`2026-Q1`: 1,926 篇 · `2026-Q2`: 1,751 篇 · `2026-Q3`: 1,445 篇 · `2026-Q4`: 2,105 篇）
 - **平均社区热度**：**18.81 Upvotes** ｜ **代码仓库开源率**：**62.3%**
 
 | 排名 | 日期 | ArXiv ID | 论文标题 | 机构 | 主领域 | Upvotes |
@@ -94,7 +94,7 @@
 
 <!-- AUTO-SYNC:START:recent_frontier_radar -->
 
-> **最新归档滚动窗口**：`2026-11-13` 至 `2026-12-18` ｜ 自动筛选近期最高社区关注度 Top 12 代表作
+> **最新归档滚动窗口**：`2026-11-16` 至 `2026-12-21` ｜ 自动筛选近期最高社区关注度 Top 12 代表作
 
 | 日期 | ArXiv | 标题与核心切入点 | 机构 | 赛道 | 热度 |
 | :--- | :--- | :--- | :--- | :--- | ---: |
@@ -108,8 +108,8 @@
 | `2026-11-18` | [2611.22115](https://arxiv.org/abs/2611.22115) | [TeleChat to Xing4: Advancing Frontier Agentic Models...](https://huggingface.co/papers/2611.22115) | XingChen-AGI | 智能体与代码工程 | **147** |
 | `2026-11-27` | [2611.34051](https://arxiv.org/abs/2611.34051) | [Stable Gated DeltaNet-2: Understanding and Mitigatin...](https://huggingface.co/papers/2611.34051) | MemTensor | 模型架构与序列建模 | **126** |
 | `2026-12-08` | [2612.05701](https://arxiv.org/abs/2612.05701) | [Levels of Embodied Intelligence: A Vision and Roadma...](https://huggingface.co/papers/2612.05701) | Roban | 具身智能与物理AI | **121** |
+| `2026-12-21` | [2612.12272](https://arxiv.org/abs/2612.12272) | [Demystifying Thinking With Images](https://huggingface.co/papers/2612.12272) | — | 训练与强化学习 | **113** |
 | `2026-11-16` | [2611.18359](https://arxiv.org/abs/2611.18359) | [Envisioning Agentic Robotics: A New Era of Robotic S...](https://huggingface.co/papers/2611.18359) | — | 具身智能与物理AI | **108** |
-| `2026-12-04` | [2612.03907](https://arxiv.org/abs/2612.03907) | [Recurloop Transformer: Superposition Across Depth an...](https://huggingface.co/papers/2612.03907) | ZGCAGI | 模型架构与序列建模 | **108** |
 
 <!-- AUTO-SYNC:END:recent_frontier_radar -->
 
