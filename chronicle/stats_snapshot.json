@@ -1,9 +1,9 @@
 {
   "earliest_date": "2023-05-04",
-  "latest_date": "2026-12-21",
-  "total_days": 935,
-  "total_papers": 18723,
-  "unique_papers": 18708,
+  "latest_date": "2026-12-22",
+  "total_days": 936,
+  "total_papers": 18765,
+  "unique_papers": 18750,
   "years": {
     "2023": {
       "total": 1609,
@@ -2274,187 +2274,187 @@
       ]
     },
     "2026": {
-      "total": 7227,
-      "avg_upvotes": 18.81,
-      "github_rate": 62.34,
-      "project_rate": 52.0,
+      "total": 7269,
+      "avg_upvotes": 18.79,
+      "github_rate": 62.37,
+      "project_rate": 52.13,
       "primary_domain": {
         "Architecture": 285,
-        "Agents": 1676,
-        "Multimodal": 866,
+        "Agents": 1691,
+        "Multimodal": 870,
         "Efficiency": 378,
-        "Training_RL": 974,
-        "Embodied": 495,
-        "Science_Eval": 698,
-        "Reasoning": 793,
-        "Vision_World": 753,
+        "Training_RL": 977,
+        "Embodied": 500,
+        "Science_Eval": 704,
+        "Reasoning": 797,
+        "Vision_World": 758,
         "Safety_Interp": 309
       },
       "multi_domain": {
-        "Architecture": 588,
-        "Agents": 2320,
-        "Reasoning": 1586,
-        "Efficiency": 852,
-        "Multimodal": 1619,
-        "Safety_Interp": 797,
-        "Science_Eval": 1838,
-        "Training_RL": 1786,
-        "Embodied": 777,
-        "Vision_World": 1322
+        "Architecture": 589,
+        "Agents": 2341,
+        "Reasoning": 1592,
+        "Efficiency": 853,
+        "Multimodal": 1625,
+        "Safety_Interp": 800,
+        "Science_Eval": 1851,
+        "Training_RL": 1792,
+        "Embodied": 786,
+        "Vision_World": 1329
       },
       "subtopics": {
-        "data_synth": 758,
-        "slm_edge": 656,
-        "harness_skills": 858,
-        "dyn_bench": 3263,
-        "rlvr_grpo": 544,
-        "swe_coding": 322,
-        "vlm_video_und": 1085,
-        "vla_policy": 333,
-        "humanoid_manip": 540,
-        "peft_sft": 643,
+        "data_synth": 760,
+        "slm_edge": 658,
+        "harness_skills": 867,
+        "dyn_bench": 3286,
+        "rlvr_grpo": 546,
+        "swe_coding": 326,
+        "vlm_video_und": 1094,
+        "vla_policy": 335,
+        "humanoid_manip": 545,
+        "peft_sft": 647,
         "dpo_rlhf": 174,
         "cot_search": 265,
-        "video_world": 788,
-        "ttc_scaling": 342,
+        "video_world": 792,
+        "ttc_scaling": 343,
         "interp_cot_mon": 238,
-        "ai4science": 272,
-        "math_formal": 304,
-        "rag_memory": 305,
+        "ai4science": 273,
+        "math_formal": 307,
+        "rag_memory": 307,
         "dlm_non_ar": 90,
         "fact_unlearn": 117,
         "omni_fusion": 182,
-        "img_flow": 433,
+        "img_flow": 434,
         "moe_routing": 211,
-        "kv_speculative": 239,
-        "3d_gs_mesh": 165,
-        "redteam_guard": 147,
-        "rsi_self_evol": 293,
-        "doc_ocr_gui": 243,
+        "kv_speculative": 240,
+        "3d_gs_mesh": 167,
+        "redteam_guard": 149,
+        "rsi_self_evol": 294,
+        "doc_ocr_gui": 246,
         "ssm_linear": 87,
         "quant_lowbit": 49,
         "residual_arch": 19
       },
       "cooccurrence": {
         "Architecture": {
-          "Architecture": 588,
-          "Vision_World": 126,
+          "Architecture": 589,
+          "Vision_World": 127,
           "Multimodal": 75,
           "Science_Eval": 107,
           "Reasoning": 65,
-          "Safety_Interp": 55,
+          "Safety_Interp": 56,
           "Efficiency": 145,
           "Agents": 37,
           "Training_RL": 136,
           "Embodied": 28
         },
         "Agents": {
-          "Agents": 2320,
-          "Reasoning": 423,
-          "Efficiency": 103,
-          "Safety_Interp": 137,
-          "Multimodal": 371,
-          "Training_RL": 395,
-          "Science_Eval": 518,
+          "Agents": 2341,
+          "Reasoning": 425,
+          "Efficiency": 104,
+          "Safety_Interp": 139,
+          "Multimodal": 373,
+          "Training_RL": 397,
+          "Science_Eval": 524,
           "Architecture": 37,
-          "Vision_World": 149,
-          "Embodied": 178
+          "Vision_World": 150,
+          "Embodied": 183
         },
         "Reasoning": {
-          "Agents": 423,
-          "Reasoning": 1586,
+          "Agents": 425,
+          "Reasoning": 1592,
           "Efficiency": 125,
-          "Science_Eval": 400,
+          "Science_Eval": 403,
           "Training_RL": 476,
-          "Vision_World": 157,
-          "Multimodal": 366,
+          "Vision_World": 158,
+          "Multimodal": 367,
           "Architecture": 65,
           "Safety_Interp": 132,
-          "Embodied": 91
+          "Embodied": 92
         },
         "Efficiency": {
-          "Agents": 103,
+          "Agents": 104,
           "Reasoning": 125,
-          "Efficiency": 852,
+          "Efficiency": 853,
           "Science_Eval": 160,
           "Architecture": 145,
           "Training_RL": 209,
           "Vision_World": 158,
-          "Multimodal": 143,
+          "Multimodal": 144,
           "Safety_Interp": 94,
           "Embodied": 51
         },
         "Multimodal": {
-          "Multimodal": 1619,
+          "Multimodal": 1625,
           "Safety_Interp": 164,
           "Science_Eval": 409,
           "Training_RL": 299,
-          "Reasoning": 366,
+          "Reasoning": 367,
           "Architecture": 75,
-          "Vision_World": 228,
-          "Agents": 371,
-          "Embodied": 193,
-          "Efficiency": 143
+          "Vision_World": 229,
+          "Agents": 373,
+          "Embodied": 195,
+          "Efficiency": 144
         },
         "Safety_Interp": {
           "Multimodal": 164,
-          "Safety_Interp": 797,
-          "Science_Eval": 191,
-          "Agents": 137,
-          "Vision_World": 129,
-          "Architecture": 55,
-          "Training_RL": 190,
+          "Safety_Interp": 800,
+          "Science_Eval": 192,
+          "Agents": 139,
+          "Vision_World": 130,
+          "Architecture": 56,
+          "Training_RL": 191,
           "Reasoning": 132,
           "Embodied": 45,
           "Efficiency": 94
         },
         "Science_Eval": {
           "Multimodal": 409,
-          "Safety_Interp": 191,
-          "Science_Eval": 1838,
-          "Training_RL": 292,
-          "Vision_World": 246,
-          "Reasoning": 400,
+          "Safety_Interp": 192,
+          "Science_Eval": 1851,
+          "Training_RL": 293,
+          "Vision_World": 248,
+          "Reasoning": 403,
           "Architecture": 107,
           "Efficiency": 160,
-          "Agents": 518,
-          "Embodied": 97
+          "Agents": 524,
+          "Embodied": 99
         },
         "Training_RL": {
-          "Training_RL": 1786,
-          "Science_Eval": 292,
-          "Vision_World": 260,
+          "Training_RL": 1792,
+          "Science_Eval": 293,
+          "Vision_World": 262,
           "Reasoning": 476,
           "Multimodal": 299,
-          "Agents": 395,
-          "Safety_Interp": 190,
+          "Agents": 397,
+          "Safety_Interp": 191,
           "Architecture": 136,
-          "Embodied": 130,
+          "Embodied": 131,
           "Efficiency": 209
         },
         "Embodied": {
-          "Embodied": 777,
+          "Embodied": 786,
           "Vision_World": 133,
-          "Training_RL": 130,
-          "Multimodal": 193,
-          "Reasoning": 91,
+          "Training_RL": 131,
+          "Multimodal": 195,
+          "Reasoning": 92,
           "Safety_Interp": 45,
-          "Science_Eval": 97,
-          "Agents": 178,
+          "Science_Eval": 99,
+          "Agents": 183,
           "Efficiency": 51,
           "Architecture": 28
         },
         "Vision_World": {
-          "Science_Eval": 246,
-          "Training_RL": 260,
-          "Vision_World": 1322,
-          "Reasoning": 157,
-          "Architecture": 126,
+          "Science_Eval": 248,
+          "Training_RL": 262,
+          "Vision_World": 1329,
+          "Reasoning": 158,
+          "Architecture": 127,
           "Embodied": 133,
-          "Safety_Interp": 129,
-          "Multimodal": 228,
+          "Safety_Interp": 130,
+          "Multimodal": 229,
           "Efficiency": 158,
-          "Agents": 149
+          "Agents": 150
         }
       },
       "top_orgs": [
@@ -2464,19 +2464,19 @@
         ],
         [
           "Tencent",
-          101
+          102
         ],
         [
           "KAIST AI",
-          86
+          87
         ],
         [
           "Tencent Hunyuan",
-          80
+          81
         ],
         [
           "Peking University",
-          80
+          81
         ],
         [
           "Google",
@@ -2488,7 +2488,7 @@
         ],
         [
           "National University of Singapore",
-          73
+          74
         ],
         [
           "ByteDance Seed",
@@ -2496,7 +2496,7 @@
         ],
         [
           "Shanghai Jiao Tong University",
-          63
+          64
         ],
         [
           "ByteDance",
@@ -2504,7 +2504,7 @@
         ],
         [
           "Tsinghua University",
-          56
+          58
         ],
         [
           "Qwen",
@@ -2516,7 +2516,7 @@
         ],
         [
           "Microsoft Research",
-          47
+          48
         ]
       ],
       "top_papers": [
@@ -3900,61 +3900,61 @@
       }
     },
     "2026-Q4": {
-      "total": 2105,
-      "avg_upvotes": 20.02,
-      "github_rate": 67.74,
+      "total": 2147,
+      "avg_upvotes": 19.94,
+      "github_rate": 67.77,
       "primary_domain": {
-        "Training_RL": 258,
-        "Multimodal": 209,
-        "Agents": 558,
-        "Science_Eval": 216,
+        "Training_RL": 261,
+        "Multimodal": 213,
+        "Agents": 573,
+        "Science_Eval": 222,
         "Safety_Interp": 75,
-        "Reasoning": 155,
-        "Embodied": 201,
+        "Reasoning": 159,
+        "Embodied": 206,
         "Architecture": 95,
-        "Vision_World": 224,
+        "Vision_World": 229,
         "Efficiency": 114
       },
       "multi_domain": {
-        "Training_RL": 475,
-        "Architecture": 193,
-        "Multimodal": 438,
-        "Agents": 779,
-        "Reasoning": 339,
-        "Science_Eval": 537,
-        "Safety_Interp": 187,
-        "Efficiency": 263,
-        "Embodied": 319,
-        "Vision_World": 406
+        "Training_RL": 481,
+        "Architecture": 194,
+        "Multimodal": 444,
+        "Agents": 800,
+        "Reasoning": 345,
+        "Science_Eval": 550,
+        "Safety_Interp": 190,
+        "Efficiency": 264,
+        "Embodied": 328,
+        "Vision_World": 413
       },
       "subtopics": {
-        "data_synth": 225,
-        "ttc_scaling": 69,
-        "rsi_self_evol": 125,
-        "img_flow": 107,
-        "dyn_bench": 943,
-        "harness_skills": 289,
-        "vlm_video_und": 321,
-        "vla_policy": 134,
-        "video_world": 265,
-        "peft_sft": 194,
-        "3d_gs_mesh": 55,
-        "math_formal": 61,
-        "doc_ocr_gui": 72,
+        "data_synth": 227,
+        "ttc_scaling": 70,
+        "rsi_self_evol": 126,
+        "img_flow": 108,
+        "dyn_bench": 966,
+        "harness_skills": 298,
+        "vlm_video_und": 330,
+        "vla_policy": 136,
+        "video_world": 269,
+        "peft_sft": 198,
+        "3d_gs_mesh": 57,
+        "math_formal": 64,
+        "doc_ocr_gui": 75,
         "dlm_non_ar": 22,
-        "slm_edge": 171,
-        "humanoid_manip": 206,
-        "rag_memory": 85,
+        "slm_edge": 173,
+        "humanoid_manip": 211,
+        "rag_memory": 87,
         "interp_cot_mon": 57,
         "moe_routing": 76,
-        "swe_coding": 81,
-        "rlvr_grpo": 121,
-        "kv_speculative": 84,
+        "swe_coding": 85,
+        "rlvr_grpo": 123,
+        "kv_speculative": 85,
         "omni_fusion": 64,
-        "redteam_guard": 36,
+        "redteam_guard": 38,
         "dpo_rlhf": 30,
         "cot_search": 39,
-        "ai4science": 73,
+        "ai4science": 74,
         "fact_unlearn": 24,
         "ssm_linear": 29,
         "residual_arch": 12,
@@ -3968,27 +3968,27 @@
     "Agents": 63.4,
     "Multimodal": 65.1,
     "Efficiency": 61.6,
-    "Vision_World": 61.0,
+    "Vision_World": 60.9,
     "Architecture": 63.7,
     "Safety_Interp": 61.6,
-    "Embodied": 63.3,
+    "Embodied": 63.4,
     "Science_Eval": 63.0
   },
   "domain_totals": {
-    "Training_RL": 2519,
-    "Reasoning": 2307,
-    "Agents": 2602,
-    "Multimodal": 2607,
+    "Training_RL": 2522,
+    "Reasoning": 2311,
+    "Agents": 2617,
+    "Multimodal": 2611,
     "Efficiency": 880,
-    "Vision_World": 2815,
+    "Vision_World": 2820,
     "Architecture": 886,
     "Safety_Interp": 951,
-    "Embodied": 903,
-    "Science_Eval": 2253
+    "Embodied": 908,
+    "Science_Eval": 2259
   },
   "recent_window": {
-    "from": "2026-11-16",
-    "to": "2026-12-21"
+    "from": "2026-11-17",
+    "to": "2026-12-22"
   },
   "recent_frontier_papers": [
     {
@@ -4144,6 +4144,25 @@
       "arxiv_url": "https://arxiv.org/abs/2612.05429"
     },
     {
+      "arxiv_id": "2612.34628",
+      "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+      "date": "2026-12-22",
+      "year": "2026",
+      "quarter": "2026-Q4",
+      "upvotes": 149,
+      "organization": "Microsoft Research",
+      "primary_domain": "Agents",
+      "domains": [
+        "Agents"
+      ],
+      "subtopics": [
+        "harness_skills"
+      ],
+      "github_repo": "",
+      "hf_url": "https://huggingface.co/papers/2612.34628",
+      "arxiv_url": "https://arxiv.org/abs/2612.34628"
+    },
+    {
       "arxiv_id": "2611.22115",
       "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
       "date": "2026-11-18",
@@ -4207,6 +4226,28 @@
       "arxiv_url": "https://arxiv.org/abs/2612.05701"
     },
     {
+      "arxiv_id": "2612.18102",
+      "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+      "date": "2026-12-22",
+      "year": "2026",
+      "quarter": "2026-Q4",
+      "upvotes": 116,
+      "organization": "Tsinghua University",
+      "primary_domain": "Agents",
+      "domains": [
+        "Agents",
+        "Safety_Interp",
+        "Science_Eval"
+      ],
+      "subtopics": [
+        "swe_coding",
+        "dyn_bench"
+      ],
+      "github_repo": "https://github.com/cyberplayground-bench/cyberplayground",
+      "hf_url": "https://huggingface.co/papers/2612.18102",
+      "arxiv_url": "https://arxiv.org/abs/2612.18102"
+    },
+    {
       "arxiv_id": "2612.12272",
       "title": "Demystifying Thinking With Images",
       "date": "2026-12-21",
@@ -4227,27 +4268,6 @@
       "github_repo": "https://github.com/Irisicy4/DemystifyingTWI",
       "hf_url": "https://huggingface.co/papers/2612.12272",
       "arxiv_url": "https://arxiv.org/abs/2612.12272"
-    },
-    {
-      "arxiv_id": "2611.18359",
-      "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "date": "2026-11-16",
-      "year": "2026",
-      "quarter": "2026-Q4",
-      "upvotes": 108,
-      "organization": "",
-      "primary_domain": "Embodied",
-      "domains": [
-        "Embodied",
-        "Agents"
-      ],
-      "subtopics": [
-        "harness_skills",
-        "dyn_bench"
-      ],
-      "github_repo": "",
-      "hf_url": "https://huggingface.co/papers/2611.18359",
-      "arxiv_url": "https://arxiv.org/abs/2611.18359"
     },
     {
       "arxiv_id": "2612.03907",
@@ -4389,27 +4409,6 @@
       "github_repo": "https://github.com/Linxi000/attention-misalignment",
       "hf_url": "https://huggingface.co/papers/2612.11568",
       "arxiv_url": "https://arxiv.org/abs/2612.11568"
-    },
-    {
-      "arxiv_id": "2611.17621",
-      "title": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs",
-      "date": "2026-11-18",
-      "year": "2026",
-      "quarter": "2026-Q4",
-      "upvotes": 91,
-      "organization": "SLAI-AITP",
-      "primary_domain": "Agents",
-      "domains": [
-        "Agents",
-        "Science_Eval"
-      ],
-      "subtopics": [
-        "harness_skills",
-        "dyn_bench"
-      ],
-      "github_repo": "https://github.com/SLAI-AITP/AscendGYM",
-      "hf_url": "https://huggingface.co/papers/2611.17621",
-      "arxiv_url": "https://arxiv.org/abs/2611.17621"
     }
   ],
   "top_100_landmark_papers": [
