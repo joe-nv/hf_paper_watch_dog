@@ -1,9 +1,9 @@
 {
   "earliest_date": "2023-05-04",
-  "latest_date": "2026-12-31",
-  "total_days": 943,
-  "total_papers": 19017,
-  "unique_papers": 19002,
+  "latest_date": "2027-01-01",
+  "total_days": 944,
+  "total_papers": 19030,
+  "unique_papers": 19015,
   "years": {
     "2023": {
       "total": 1609,
@@ -3039,6 +3039,402 @@
           "arxiv_url": "https://arxiv.org/abs/2601.05242"
         }
       ]
+    },
+    "2027": {
+      "total": 13,
+      "avg_upvotes": 6.62,
+      "github_rate": 46.15,
+      "project_rate": 69.23,
+      "primary_domain": {
+        "Embodied": 2,
+        "Agents": 1,
+        "Multimodal": 4,
+        "Vision_World": 2,
+        "Training_RL": 2,
+        "Science_Eval": 2
+      },
+      "multi_domain": {
+        "Embodied": 3,
+        "Multimodal": 6,
+        "Reasoning": 2,
+        "Agents": 2,
+        "Science_Eval": 4,
+        "Vision_World": 2,
+        "Training_RL": 2,
+        "Architecture": 2
+      },
+      "subtopics": {
+        "ttc_scaling": 1,
+        "vlm_video_und": 4,
+        "rsi_self_evol": 1,
+        "video_world": 2,
+        "vla_policy": 3,
+        "swe_coding": 1,
+        "dyn_bench": 5,
+        "slm_edge": 3,
+        "harness_skills": 1,
+        "humanoid_manip": 1,
+        "omni_fusion": 1,
+        "data_synth": 1,
+        "dlm_non_ar": 1,
+        "rlvr_grpo": 1,
+        "ai4science": 2,
+        "moe_routing": 1,
+        "interp_cot_mon": 1
+      },
+      "cooccurrence": {
+        "Embodied": {
+          "Embodied": 3,
+          "Multimodal": 2,
+          "Reasoning": 1,
+          "Agents": 1
+        },
+        "Multimodal": {
+          "Embodied": 2,
+          "Multimodal": 6,
+          "Reasoning": 2,
+          "Agents": 1,
+          "Science_Eval": 1,
+          "Architecture": 1
+        },
+        "Reasoning": {
+          "Embodied": 1,
+          "Multimodal": 2,
+          "Reasoning": 2
+        },
+        "Agents": {
+          "Agents": 2,
+          "Science_Eval": 1,
+          "Multimodal": 1,
+          "Embodied": 1
+        },
+        "Science_Eval": {
+          "Agents": 1,
+          "Science_Eval": 4,
+          "Vision_World": 1,
+          "Multimodal": 1,
+          "Architecture": 1
+        },
+        "Vision_World": {
+          "Vision_World": 2,
+          "Science_Eval": 1
+        },
+        "Training_RL": {
+          "Training_RL": 2,
+          "Architecture": 1
+        },
+        "Architecture": {
+          "Training_RL": 1,
+          "Architecture": 2,
+          "Science_Eval": 1,
+          "Multimodal": 1
+        }
+      },
+      "top_orgs": [
+        [
+          "Amazon Frontier AI & Robotics",
+          1
+        ],
+        [
+          "Nanjing University",
+          1
+        ],
+        [
+          "National University of Singapore",
+          1
+        ],
+        [
+          "University of Queensland",
+          1
+        ],
+        [
+          "University of Illinois at Urbana-Champaign",
+          1
+        ],
+        [
+          "The University of Queensland",
+          1
+        ],
+        [
+          "King's College London",
+          1
+        ]
+      ],
+      "top_papers": [
+        {
+          "arxiv_id": "2612.51192",
+          "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 25,
+          "organization": "Amazon Frontier AI & Robotics",
+          "primary_domain": "Embodied",
+          "domains": [
+            "Embodied",
+            "Multimodal",
+            "Reasoning"
+          ],
+          "subtopics": [
+            "ttc_scaling",
+            "vlm_video_und",
+            "rsi_self_evol",
+            "video_world",
+            "vla_policy"
+          ],
+          "github_repo": "https://github.com/jyzhang1208/DreamOne",
+          "hf_url": "https://huggingface.co/papers/2612.51192",
+          "arxiv_url": "https://arxiv.org/abs/2612.51192"
+        },
+        {
+          "arxiv_id": "2612.44359",
+          "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 19,
+          "organization": "Nanjing University",
+          "primary_domain": "Agents",
+          "domains": [
+            "Agents",
+            "Science_Eval"
+          ],
+          "subtopics": [
+            "swe_coding",
+            "dyn_bench"
+          ],
+          "github_repo": "https://github.com/NJUNLP/webProgramBench",
+          "hf_url": "https://huggingface.co/papers/2612.44359",
+          "arxiv_url": "https://arxiv.org/abs/2612.44359"
+        },
+        {
+          "arxiv_id": "2612.47935",
+          "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 12,
+          "organization": "",
+          "primary_domain": "Multimodal",
+          "domains": [
+            "Multimodal",
+            "Agents",
+            "Embodied"
+          ],
+          "subtopics": [
+            "slm_edge",
+            "vlm_video_und",
+            "harness_skills",
+            "vla_policy",
+            "humanoid_manip"
+          ],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2612.47935",
+          "arxiv_url": "https://arxiv.org/abs/2612.47935"
+        },
+        {
+          "arxiv_id": "2612.49296",
+          "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 8,
+          "organization": "",
+          "primary_domain": "Vision_World",
+          "domains": [
+            "Vision_World"
+          ],
+          "subtopics": [
+            "video_world"
+          ],
+          "github_repo": "https://github.com/Zanue/Dropout-Forcing",
+          "hf_url": "https://huggingface.co/papers/2612.49296",
+          "arxiv_url": "https://arxiv.org/abs/2612.49296"
+        },
+        {
+          "arxiv_id": "2612.48314",
+          "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 6,
+          "organization": "National University of Singapore",
+          "primary_domain": "Multimodal",
+          "domains": [
+            "Multimodal"
+          ],
+          "subtopics": [
+            "omni_fusion"
+          ],
+          "github_repo": "https://github.com/Omni-Galaxies/UniPR",
+          "hf_url": "https://huggingface.co/papers/2612.48314",
+          "arxiv_url": "https://arxiv.org/abs/2612.48314"
+        },
+        {
+          "arxiv_id": "2612.51119",
+          "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 3,
+          "organization": "",
+          "primary_domain": "Embodied",
+          "domains": [
+            "Embodied"
+          ],
+          "subtopics": [
+            "vlm_video_und",
+            "vla_policy"
+          ],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2612.51119",
+          "arxiv_url": "https://arxiv.org/abs/2612.51119"
+        },
+        {
+          "arxiv_id": "2612.43762",
+          "title": "In Search of Lost Consistency in Dataset Distillation",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 3,
+          "organization": "",
+          "primary_domain": "Training_RL",
+          "domains": [
+            "Training_RL"
+          ],
+          "subtopics": [
+            "data_synth"
+          ],
+          "github_repo": "https://github.com/Namelessness5/datadistillbed",
+          "hf_url": "https://huggingface.co/papers/2612.43762",
+          "arxiv_url": "https://arxiv.org/abs/2612.43762"
+        },
+        {
+          "arxiv_id": "2612.47860",
+          "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 2,
+          "organization": "University of Queensland",
+          "primary_domain": "Training_RL",
+          "domains": [
+            "Training_RL",
+            "Architecture"
+          ],
+          "subtopics": [
+            "dlm_non_ar",
+            "rlvr_grpo",
+            "dyn_bench"
+          ],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2612.47860",
+          "arxiv_url": "https://arxiv.org/abs/2612.47860"
+        },
+        {
+          "arxiv_id": "2612.50249",
+          "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 2,
+          "organization": "",
+          "primary_domain": "Vision_World",
+          "domains": [
+            "Vision_World",
+            "Science_Eval"
+          ],
+          "subtopics": [
+            "slm_edge",
+            "ai4science"
+          ],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2612.50249",
+          "arxiv_url": "https://arxiv.org/abs/2612.50249"
+        },
+        {
+          "arxiv_id": "2612.47348",
+          "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 2,
+          "organization": "University of Illinois at Urbana-Champaign",
+          "primary_domain": "Science_Eval",
+          "domains": [
+            "Science_Eval"
+          ],
+          "subtopics": [
+            "dyn_bench"
+          ],
+          "github_repo": "https://github.com/chenyuen0103/causalmix-benchmark",
+          "hf_url": "https://huggingface.co/papers/2612.47348",
+          "arxiv_url": "https://arxiv.org/abs/2612.47348"
+        },
+        {
+          "arxiv_id": "2609.37656",
+          "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 2,
+          "organization": "The University of Queensland",
+          "primary_domain": "Multimodal",
+          "domains": [
+            "Multimodal",
+            "Reasoning"
+          ],
+          "subtopics": [
+            "vlm_video_und",
+            "dyn_bench"
+          ],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2609.37656",
+          "arxiv_url": "https://arxiv.org/abs/2609.37656"
+        },
+        {
+          "arxiv_id": "2612.49350",
+          "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 1,
+          "organization": "King's College London",
+          "primary_domain": "Science_Eval",
+          "domains": [
+            "Science_Eval",
+            "Multimodal",
+            "Architecture"
+          ],
+          "subtopics": [
+            "moe_routing",
+            "slm_edge",
+            "interp_cot_mon",
+            "ai4science",
+            "dyn_bench"
+          ],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2612.49350",
+          "arxiv_url": "https://arxiv.org/abs/2612.49350"
+        },
+        {
+          "arxiv_id": "2612.49429",
+          "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+          "date": "2027-01-01",
+          "year": "2027",
+          "quarter": "2027-Q1",
+          "upvotes": 1,
+          "organization": "",
+          "primary_domain": "Multimodal",
+          "domains": [
+            "Multimodal"
+          ],
+          "subtopics": [],
+          "github_repo": "",
+          "hf_url": "https://huggingface.co/papers/2612.49429",
+          "arxiv_url": "https://arxiv.org/abs/2612.49429"
+        }
+      ]
     }
   },
   "quarters": {
@@ -3960,35 +4356,77 @@
         "residual_arch": 13,
         "quant_lowbit": 24
       }
+    },
+    "2027-Q1": {
+      "total": 13,
+      "avg_upvotes": 6.62,
+      "github_rate": 46.15,
+      "primary_domain": {
+        "Embodied": 2,
+        "Agents": 1,
+        "Multimodal": 4,
+        "Vision_World": 2,
+        "Training_RL": 2,
+        "Science_Eval": 2
+      },
+      "multi_domain": {
+        "Embodied": 3,
+        "Multimodal": 6,
+        "Reasoning": 2,
+        "Agents": 2,
+        "Science_Eval": 4,
+        "Vision_World": 2,
+        "Training_RL": 2,
+        "Architecture": 2
+      },
+      "subtopics": {
+        "ttc_scaling": 1,
+        "vlm_video_und": 4,
+        "rsi_self_evol": 1,
+        "video_world": 2,
+        "vla_policy": 3,
+        "swe_coding": 1,
+        "dyn_bench": 5,
+        "slm_edge": 3,
+        "harness_skills": 1,
+        "humanoid_manip": 1,
+        "omni_fusion": 1,
+        "data_synth": 1,
+        "dlm_non_ar": 1,
+        "rlvr_grpo": 1,
+        "ai4science": 2,
+        "moe_routing": 1,
+        "interp_cot_mon": 1
+      }
     }
   },
   "domain_open_source_rate": {
     "Training_RL": 59.3,
     "Reasoning": 63.4,
     "Agents": 63.5,
-    "Multimodal": 65.2,
+    "Multimodal": 65.1,
     "Efficiency": 61.7,
     "Vision_World": 61.0,
     "Architecture": 63.6,
     "Safety_Interp": 61.4,
-    "Embodied": 63.9,
+    "Embodied": 63.8,
     "Science_Eval": 63.1
   },
   "domain_totals": {
-    "Training_RL": 2551,
+    "Training_RL": 2553,
     "Reasoning": 2329,
-    "Agents": 2695,
-    "Multimodal": 2636,
+    "Agents": 2696,
+    "Multimodal": 2640,
     "Efficiency": 888,
-    "Vision_World": 2845,
+    "Vision_World": 2847,
     "Architecture": 893,
     "Safety_Interp": 960,
-    "Embodied": 938,
-    "Science_Eval": 2282
+    "Embodied": 940,
+    "Science_Eval": 2284
   },
   "recent_window": {
-    "from": "2026-11-26",
-    "to": "2026-12-31"
+    "from": "2026-11-27",
+    "to": "2027-01-01"
   },
   "recent_frontier_papers": [
     {
@@ -4306,26 +4744,6 @@
       "arxiv_url": "https://arxiv.org/abs/2612.11222"
     },
     {
-      "arxiv_id": "2611.34849",
-      "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
-      "date": "2026-11-26",
-      "year": "2026",
-      "quarter": "2026-Q4",
-      "upvotes": 101,
-      "organization": "PKU-VaLuE-Lab",
-      "primary_domain": "Science_Eval",
-      "domains": [
-        "Science_Eval",
-        "Agents"
-      ],
-      "subtopics": [
-        "dyn_bench"
-      ],
-      "github_repo": "https://github.com/Real2SimHub/Real2SimLab",
-      "hf_url": "https://huggingface.co/papers/2611.34849",
-      "arxiv_url": "https://arxiv.org/abs/2611.34849"
-    },
-    {
       "arxiv_id": "2611.34232",
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "date": "2026-11-27",
@@ -4414,6 +4832,28 @@
       "github_repo": "https://github.com/AMAP-ML/WorkX",
       "hf_url": "https://huggingface.co/papers/2612.36899",
       "arxiv_url": "https://arxiv.org/abs/2612.36899"
+    },
+    {
+      "arxiv_id": "2611.24578",
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "date": "2026-11-30",
+      "year": "2026",
+      "quarter": "2026-Q4",
+      "upvotes": 85,
+      "organization": "Chinese University of Hong Kong, Shenzhen",
+      "primary_domain": "Agents",
+      "domains": [
+        "Agents"
+      ],
+      "subtopics": [
+        "vlm_video_und",
+        "harness_skills",
+        "rsi_self_evol",
+        "dyn_bench"
+      ],
+      "github_repo": "https://github.com/beita6969/BaseRSI",
+      "hf_url": "https://huggingface.co/papers/2611.24578",
+      "arxiv_url": "https://arxiv.org/abs/2611.24578"
     }
   ],
   "top_100_landmark_papers": [
